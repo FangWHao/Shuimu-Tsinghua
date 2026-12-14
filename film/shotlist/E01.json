@@ -1,0 +1,103 @@
+{
+ "h": 16.161,
+ "day": 282,
+ "profile": "cirrus",
+ "start": 79,
+ "iris": 6.32,
+ "ease": 0.28,
+ "inertia": 0.632,
+ "spp": 29,
+ "minimum": 6,
+ "noise": 0.0515,
+ "tile": 0,
+ "ev": 0.136,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 643,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 16,
+ "filter": 1.265,
+ "key": "E01",
+ "title": "镜池金影",
+ "blend": "stage/ReedPond.blend",
+ "anchor": "MirrorWide",
+ "count": 168,
+ "path": [
+  [
+   -5.1,
+   -0.23,
+   0.86
+  ],
+  [
+   -3.214,
+   0.017,
+   1.057
+  ],
+  [
+   -0.85,
+   0.219,
+   1.179
+  ],
+  [
+   3.844,
+   0.531,
+   1.411
+  ]
+ ],
+ "pan": [
+  [
+   -3.38,
+   -2.843,
+   0
+  ],
+  [
+   -1.07,
+   0.051,
+   0
+  ],
+  [
+   0.852,
+   4.181,
+   0
+  ],
+  [
+   2.057,
+   6.832,
+   0
+  ]
+ ],
+ "mm": [
+  32.744,
+  39.54
+ ],
+ "focus": [
+  113.1,
+  135.4
+ ],
+ "effects": [
+  "gold"
+ ],
+ "floor": 0.445,
+ "lab": true,
+ "lab_threads": 17,
+ "screen": {
+  "guard": 10,
+  "maxwind": 0.61,
+  "scatter": false,
+  "static": false
+ },
+ "interlude": [
+  "film_grasslight",
+  "film_asphalt8",
+  "film_waterclock8",
+  "film_ripple8",
+  "film_main_cast8",
+  "film_evening_finish146",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

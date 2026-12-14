@@ -1,0 +1,18 @@
+{
+  "id": "kloofendal_38d_partly_cloudy_puresky",
+  "source": "https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky",
+  "license": "CC0",
+  "author": {
+    "Greg Zaal": "Original",
+    "Jarod Guest": "Sky edits"
+  },
+  "file": {
+    "size": 20462635,
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloofendal_38d_partly_cloudy_puresky_4k.hdr",
+    "md5": "f0e9e19f824767c92f36d2af7ae605b8"
+  },
+  "azimuth": -0.6258641614573416,
+  "elevation": 0.6611457195787114,
+  "median": 0.2220052033662796,
+  "max": 44288.0
+}

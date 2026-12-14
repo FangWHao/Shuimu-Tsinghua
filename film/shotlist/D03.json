@@ -1,0 +1,97 @@
+{
+ "h": 15.703,
+ "day": 282,
+ "profile": "leaf",
+ "start": 34,
+ "iris": 5.3,
+ "ease": 0.303,
+ "inertia": 0.784,
+ "spp": 23,
+ "minimum": 5,
+ "noise": 0.0571,
+ "tile": 0,
+ "ev": 0.084,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 948,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 16,
+ "filter": 1.265,
+ "key": "D03",
+ "title": "万泉河 · 秋水",
+ "blend": "stage/ReedBrook.blend",
+ "anchor": "Wanquan",
+ "count": 144,
+ "path": [
+  [
+   -0.47,
+   -0.313,
+   -2.78
+  ],
+  [
+   -0.052,
+   -0.137,
+   -1.21
+  ],
+  [
+   0.29,
+   0.05,
+   0.81
+  ],
+  [
+   0.657,
+   0.411,
+   2.735
+  ]
+ ],
+ "pan": [
+  [
+   -2.078,
+   -2.911,
+   0
+  ],
+  [
+   -0.615,
+   -1.134,
+   0
+  ],
+  [
+   0.866,
+   1.076,
+   0
+  ],
+  [
+   2.255,
+   2.617,
+   0
+  ]
+ ],
+ "focus": [
+  22.83,
+  36.317
+ ],
+ "mm": [
+  43.736,
+  45.658
+ ],
+ "lab": true,
+ "lab_threads": 17,
+ "screen": {
+  "guard": 10,
+  "maxwind": 0.61,
+  "scatter": false,
+  "static": false
+ },
+ "interlude": [
+  "film_grasslight",
+  "film_pond8",
+  "film_waterclock8",
+  "film_river_bank146",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

@@ -1,0 +1,91 @@
+{
+ "h": 15.84,
+ "day": 282,
+ "profile": "leaf",
+ "start": 73,
+ "iris": 9.316,
+ "ease": 0.43,
+ "inertia": 0.786,
+ "spp": 31,
+ "minimum": 7,
+ "noise": 0.05,
+ "tile": 0,
+ "ev": 0.007,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 176,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 16,
+ "filter": 1.265,
+ "key": "D01",
+ "title": "残荷 · 叶缘",
+ "blend": "stage/ReedPearl.blend",
+ "anchor": "ShoreMargin",
+ "count": 144,
+ "path": [
+  [
+   -0.121,
+   0.025,
+   0.006
+  ],
+  [
+   -0.074,
+   0.032,
+   0.039
+  ],
+  [
+   0.06,
+   0.068,
+   0.026
+  ],
+  [
+   0.146,
+   0.093,
+   0.019
+  ]
+ ],
+ "pan": [
+  [
+   -0.037,
+   -0.021,
+   0
+  ],
+  [
+   0.017,
+   -0.006,
+   0
+  ],
+  [
+   0.072,
+   -0.037,
+   0
+  ]
+ ],
+ "mm": 87.41,
+ "breath": 0.034,
+ "rack": [
+  0.14,
+  0.52,
+  2.183,
+  2.414
+ ],
+ "lab": true,
+ "lab_threads": 17,
+ "screen": {
+  "guard": 10,
+  "maxwind": 0.61,
+  "scatter": false,
+  "static": false
+ },
+ "interlude": [
+  "film_pond8",
+  "film_waterclock8",
+  "film_river_lotus146",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

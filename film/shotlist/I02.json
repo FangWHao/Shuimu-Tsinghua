@@ -1,0 +1,101 @@
+{
+ "h": 9.25,
+ "day": 244,
+ "profile": "katydid",
+ "start": 157,
+ "iris": 5.25,
+ "ease": 0.135,
+ "inertia": 0.132,
+ "spp": 41,
+ "minimum": 9,
+ "noise": 0.041,
+ "tile": 0,
+ "ev": 0.065,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 239,
+ "bounce": 8,
+ "diffuse": 4,
+ "gloss": 4,
+ "transparent": 14,
+ "filter": 1.265,
+ "key": "I02",
+ "count": 48,
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "threads": 2,
+ "blend": "stage/moderndone.blend",
+ "title": "新清华学堂 · 紫荆灯下",
+ "anchor": "NHall",
+ "origin": [
+  124.919111,
+  -73.702585,
+  2.986
+ ],
+ "aim": [
+  102.510214,
+  -74.940358,
+  10.357
+ ],
+ "path": [
+  [
+   -0.0385,
+   0.101,
+   1.891
+  ],
+  [
+   -0.0377,
+   0.43,
+   2.19
+  ],
+  [
+   -0.0371,
+   0.878,
+   2.538
+  ],
+  [
+   -0.0363,
+   1.263,
+   2.919
+  ]
+ ],
+ "pan": [
+  [
+   0.007,
+   0.31,
+   0.0
+  ],
+  [
+   0.007,
+   0.681,
+   0.0
+  ],
+  [
+   0.007,
+   1.126,
+   0.0
+  ],
+  [
+   0.007,
+   1.504,
+   0.0
+  ]
+ ],
+ "shift": 0.059,
+ "mm": [
+  12.483,
+  12.511
+ ],
+ "focus": [
+  18.744,
+  17.383
+ ],
+ "interlude": [
+  "film_arts_in9",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

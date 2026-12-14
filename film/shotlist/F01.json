@@ -1,0 +1,99 @@
+{
+ "h": 16.881,
+ "day": 256,
+ "profile": "ginkgo",
+ "start": 71,
+ "iris": 7.43,
+ "ease": 0.344,
+ "inertia": 0.31,
+ "spp": 36,
+ "minimum": 8,
+ "noise": 0.0468,
+ "tile": 0,
+ "ev": 0.243,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 803,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 16,
+ "filter": 1.265,
+ "key": "F01",
+ "title": "日暮清华园",
+ "origin": [
+  66,
+  460,
+  302
+ ],
+ "aim": [
+  -329,
+  71,
+  13
+ ],
+ "blend": "stage/ReedPan.blend",
+ "anchor": "OldAxis",
+ "count": 168,
+ "mm": [
+  49.459,
+  45.27
+ ],
+ "lab": true,
+ "lab_threads": 17,
+ "screen": {
+  "guard": 17.4,
+  "reach": 171,
+  "maxwind": 0.62
+ },
+ "path": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   20.57584,
+   11,
+   -9.03519
+  ],
+  [
+   48.21173,
+   31,
+   -16.60209
+  ],
+  [
+   62.36427,
+   42,
+   -17.90804
+  ]
+ ],
+ "pan": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   2.72012,
+   0,
+   14.16337
+  ],
+  [
+   -3.78976,
+   0,
+   33.20599
+  ]
+ ],
+ "interlude": [
+  "film_grasslight",
+  "film_altitude8",
+  "film_asphalt8",
+  "film_quad8",
+  "film_homebound8",
+  "film_evening_finish146",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

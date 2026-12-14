@@ -1,0 +1,108 @@
+{
+ "h": 15.803,
+ "day": 282,
+ "profile": "leaf",
+ "start": 7,
+ "iris": 11.93,
+ "ease": 0.08,
+ "inertia": 0.715,
+ "spp": 28,
+ "minimum": 6,
+ "noise": 0.0523,
+ "tile": 0,
+ "ev": 0.014,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 657,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 16,
+ "filter": 1.265,
+ "key": "D02",
+ "title": "水木清华 · 鸳鸯",
+ "blend": "stage/ReedBird.blend",
+ "anchor": "Pair",
+ "origin": [
+  -455.04,
+  118.747,
+  0.182
+ ],
+ "aim": [
+  -456.286,
+  121.57,
+  -0.624
+ ],
+ "count": 132,
+ "mm": [
+  60.71,
+  63.73
+ ],
+ "focus": [
+  2.949,
+  2.913,
+  2.871,
+  2.814
+ ],
+ "path": [
+  [
+   -0.15764,
+   0.043,
+   -0.17636
+  ],
+  [
+   0.04665,
+   -0.017,
+   -0.21625
+  ],
+  [
+   0.32397,
+   -0.09,
+   -0.46217
+  ],
+  [
+   0.54471,
+   -0.129,
+   -0.58365
+  ]
+ ],
+ "pan": [
+  [
+   0.0191,
+   -0.024,
+   -0.04341
+  ],
+  [
+   0.16194,
+   0.017,
+   -0.19281
+  ],
+  [
+   0.37048,
+   0.006,
+   -0.38651
+  ],
+  [
+   0.63277,
+   -0.008,
+   -0.67389
+  ]
+ ],
+ "lab": true,
+ "lab_threads": 17,
+ "screen": {
+  "guard": 10,
+  "maxwind": 0.61,
+  "scatter": false,
+  "static": false
+ },
+ "interlude": [
+  "film_pond8",
+  "film_waterclock8",
+  "film_river_birds146",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

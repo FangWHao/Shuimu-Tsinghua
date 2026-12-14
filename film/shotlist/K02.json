@@ -1,0 +1,98 @@
+{
+ "h": 14.56,
+ "day": 277,
+ "profile": "ginkgo",
+ "start": 313,
+ "iris": 2.02,
+ "ease": 0.195,
+ "inertia": 0.39,
+ "spp": 29,
+ "minimum": 6,
+ "noise": 0.0515,
+ "tile": 0,
+ "ev": -0.19,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 235,
+ "phase": 2.101,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 16,
+ "filter": 1.265,
+ "key": "K02",
+ "title": "大草坪 · 日晷与花径",
+ "blend": "stage/ReedHerQuad.blend",
+ "anchor": "Sundial",
+ "count": 120,
+ "path": [
+  [
+   1.72,
+   -0.31,
+   -0.35
+  ],
+  [
+   0.75,
+   -0.19,
+   0.287
+  ],
+  [
+   -0.72,
+   0.12,
+   0.39
+  ],
+  [
+   -1.96,
+   0.38,
+   -0.075
+  ]
+ ],
+ "pan": [
+  [
+   0.3,
+   0.057,
+   0
+  ],
+  [
+   0.135,
+   0.107,
+   0
+  ],
+  [
+   -0.32,
+   0.166,
+   0
+  ]
+ ],
+ "mm": [
+  44.3,
+  41.45
+ ],
+ "shift": 0.0,
+ "screen": {
+  "guard": 4.2,
+  "reach": 174,
+  "maxwind": 0.615
+ },
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "effects": [
+  "dust"
+ ],
+ "focus": [
+  6.62,
+  5.79,
+  5.6,
+  6.38
+ ],
+ "interlude": [
+  "film_grasslight",
+  "film_grass_heritage",
+  "film_sundial",
+  "film_pavement8"
+ ],
+ "rgb16": true
+}

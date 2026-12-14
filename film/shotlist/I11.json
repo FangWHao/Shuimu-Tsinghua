@@ -1,0 +1,96 @@
+{
+ "h": 16.06,
+ "day": 276,
+ "profile": "katydid",
+ "start": 137,
+ "iris": 6.18,
+ "ease": 0.175,
+ "inertia": 0.174,
+ "spp": 45,
+ "minimum": 10,
+ "noise": 0.0394,
+ "tile": 0,
+ "ev": 0.127,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 420,
+ "bounce": 8,
+ "diffuse": 4,
+ "gloss": 4,
+ "transparent": 14,
+ "filter": 1.265,
+ "key": "I11",
+ "count": 48,
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "blend": "stage/athleticsfinal.blend",
+ "title": "综合体育馆 · 主场与蓝色看台",
+ "anchor": "ArenaInside",
+ "origin": [
+  360.927746663367,
+  207.02432554920543,
+  8.571
+ ],
+ "aim": [
+  366.8393648543866,
+  237.44868604147553,
+  6.577
+ ],
+ "path": [
+  [
+   -0.923,
+   -0.057,
+   -0.178
+  ],
+  [
+   -0.22,
+   0.005,
+   -0.063
+  ],
+  [
+   0.457,
+   0.089,
+   0.105
+  ],
+  [
+   1.18,
+   0.152,
+   0.241
+  ]
+ ],
+ "pan": [
+  [
+   1.94,
+   -1.952,
+   -0.319
+  ],
+  [
+   0.903,
+   -1.54,
+   -0.121
+  ],
+  [
+   0.049,
+   -1.178,
+   0.193
+  ]
+ ],
+ "mm": [
+  19.62,
+  19.3
+ ],
+ "focus": [
+  27.8,
+  28.5
+ ],
+ "interlude": [
+  "film_arena_in11",
+  "film_distance8"
+ ],
+ "phase": 2.71,
+ "shift": 0.0,
+ "rgb16": true
+}

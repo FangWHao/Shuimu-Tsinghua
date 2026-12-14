@@ -1,0 +1,105 @@
+{
+ "h": 8.31,
+ "day": 277,
+ "profile": "ginkgo",
+ "start": 275,
+ "iris": 4.0,
+ "ease": 0.115,
+ "inertia": 0.29,
+ "spp": 47,
+ "minimum": 10,
+ "noise": 0.0417,
+ "tile": 0,
+ "ev": 0.05,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 2599,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 14,
+ "filter": 1.265,
+ "key": "J08",
+ "title": "清华大学艺术博物馆 · 东翼与天光",
+ "blend": "stage/ReedEduGallery.blend",
+ "anchor": "ClassGallery",
+ "count": 120,
+ "path": [
+  [
+   -9,
+   -3.01,
+   -2.8
+  ],
+  [
+   -3.6,
+   -1.61,
+   -1.47
+  ],
+  [
+   1.9,
+   0.61,
+   -1.02
+  ],
+  [
+   7.6,
+   3.73,
+   -1.4
+  ]
+ ],
+ "pan": [
+  [
+   -5,
+   -0.71,
+   0
+  ],
+  [
+   -3.1,
+   0,
+   0
+  ],
+  [
+   -1.2,
+   0.31,
+   0
+  ],
+  [
+   0.89,
+   0.83,
+   0
+  ]
+ ],
+ "mm": [
+  22.8,
+  22.6
+ ],
+ "screen": {
+  "guard": 3.162,
+  "reach": 174,
+  "maxwind": 0.615
+ },
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "origin": [
+  746.6,
+  -53.7,
+  10.1
+ ],
+ "aim": [
+  715,
+  -41.8,
+  16.24
+ ],
+ "shift": 0.0,
+ "phase": 7.416,
+ "interlude": [
+  "film_grasslight",
+  "film_facade_polish",
+  "film_edu_last8",
+  "film_arts_finish146",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

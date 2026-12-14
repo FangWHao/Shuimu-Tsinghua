@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.zst binary
+*.bin binary
+*.jpg binary
+*.png binary
+*.npz binary
+*.hdr binary
+*.ass -text
+*.cube -text

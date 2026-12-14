@@ -1,0 +1,1129 @@
+{
+ "packs": [
+  {
+   "name": "shuimu-0000.zst",
+   "size": 94924890,
+   "raw": 102773701,
+   "begin": 0,
+   "end": 6187,
+   "sha256": "6a3d74c2f5de2108a9bc98232f587e5fa462a2005b30cd5ac0e43eaba15fb4c5"
+  },
+  {
+   "name": "shuimu-0001.zst",
+   "size": 10613934,
+   "raw": 11527373,
+   "begin": 6187,
+   "end": 6884,
+   "sha256": "da5a5b174a0d4c031e35664a6b807574a302a945e98ce3bac69086bf083dcfd6"
+  },
+  {
+   "name": "shuimu-0002.zst",
+   "size": 47555573,
+   "raw": 102760841,
+   "begin": 6884,
+   "end": 12705,
+   "sha256": "4fcf866f981f33c6fa2a61e6b204db13493bd1a9cf715c28aacd7dc3667e77ce"
+  },
+  {
+   "name": "shuimu-0003.zst",
+   "size": 50322241,
+   "raw": 102773474,
+   "begin": 12705,
+   "end": 18549,
+   "sha256": "c5e5d0b79c2976449594e25a0be01f0eb0f56b1d695f9893f61a9fe68ef41919"
+  },
+  {
+   "name": "shuimu-0004.zst",
+   "size": 38826616,
+   "raw": 102773863,
+   "begin": 18549,
+   "end": 24053,
+   "sha256": "d5a8bd58076c1660c9798173e018d07f50f5b73a3f218f5c318b275773c0ad3b"
+  },
+  {
+   "name": "shuimu-0005.zst",
+   "size": 66732685,
+   "raw": 102767780,
+   "begin": 24053,
+   "end": 29595,
+   "sha256": "dbd60729a8a12fe9e7eba23d7470fefe1a1544f8c976e1dd28365352def29903"
+  },
+  {
+   "name": "shuimu-0006.zst",
+   "size": 93710724,
+   "raw": 102768839,
+   "begin": 29595,
+   "end": 35787,
+   "sha256": "ccd7088e7cb3a595fa9b0ad29438f2c455ca90d64893a6801f458a4435c6c83c"
+  },
+  {
+   "name": "shuimu-0007.zst",
+   "size": 27729257,
+   "raw": 102800306,
+   "begin": 35787,
+   "end": 40566,
+   "sha256": "69092dc1333a4a6ae4ac4e1872aa369793b8bb2d4abbbf67bc7e234a8e8ba16d"
+  },
+  {
+   "name": "shuimu-0008.zst",
+   "size": 34147694,
+   "raw": 102762770,
+   "begin": 40566,
+   "end": 45875,
+   "sha256": "4952e4a85184c6df7b062b85939c55df9b57938998986cef1d3b5e7ff0c557b5"
+  },
+  {
+   "name": "shuimu-0009.zst",
+   "size": 42053477,
+   "raw": 102784028,
+   "begin": 45875,
+   "end": 51715,
+   "sha256": "5574e5db82dae6de7cd2b00dace6d151933d7090cf77aed35768298bc2c0312b"
+  },
+  {
+   "name": "shuimu-0010.zst",
+   "size": 38420729,
+   "raw": 102766307,
+   "begin": 51715,
+   "end": 57444,
+   "sha256": "85f64e0e39af431ed27ddf8786340e79722cf4cc3eba9ba11eaa58fa44715865"
+  },
+  {
+   "name": "shuimu-0011.zst",
+   "size": 42008910,
+   "raw": 102764640,
+   "begin": 57444,
+   "end": 63071,
+   "sha256": "97d365acefddf9b04ac642e09df7a8f690e861361735ad1931014c1931f61293"
+  },
+  {
+   "name": "shuimu-0012.zst",
+   "size": 42593793,
+   "raw": 102788909,
+   "begin": 63071,
+   "end": 68833,
+   "sha256": "847f186643a457deba7400dfe237625ce9626e3ed27de7b69ad4dad529d8c171"
+  },
+  {
+   "name": "shuimu-0013.zst",
+   "size": 34853263,
+   "raw": 102769637,
+   "begin": 68833,
+   "end": 74593,
+   "sha256": "f04254219bc2fa818331db7c1a9ab9b4f458e137636226a0450960c39a18e5c2"
+  },
+  {
+   "name": "shuimu-0014.zst",
+   "size": 39521151,
+   "raw": 102762236,
+   "begin": 74593,
+   "end": 80485,
+   "sha256": "360796ce1fe178aefbd7e72d43ba04646e3a610649ae627b37cfaae228994a3d"
+  },
+  {
+   "name": "shuimu-0015.zst",
+   "size": 46678664,
+   "raw": 102794124,
+   "begin": 80485,
+   "end": 86033,
+   "sha256": "3eca907d3db43f6a85ea0a5ca3163b23b1425d1485df7c6a83c02fbcdad63906"
+  },
+  {
+   "name": "shuimu-0016.zst",
+   "size": 40084803,
+   "raw": 102767791,
+   "begin": 86033,
+   "end": 91847,
+   "sha256": "8ea910349ce34547157ae05d987735b228f1b2bd2e93b2b094807c684c6d43ff"
+  },
+  {
+   "name": "shuimu-0017.zst",
+   "size": 38614718,
+   "raw": 102761444,
+   "begin": 91847,
+   "end": 97641,
+   "sha256": "3b8b50d055c9652b24ded91213f9ff9de2487c5b212b425ad2e949800571458d"
+  },
+  {
+   "name": "shuimu-0018.zst",
+   "size": 38909531,
+   "raw": 102773301,
+   "begin": 97641,
+   "end": 103369,
+   "sha256": "e52e765db24b07c12099cab934ab92a95409e9eb24ecaca506eb31060357d273"
+  },
+  {
+   "name": "shuimu-0019.zst",
+   "size": 39641313,
+   "raw": 102769612,
+   "begin": 103369,
+   "end": 109176,
+   "sha256": "5764bb0e83982b99e80f4a28f23d728bcef67b52eb61c5be5db8c7f22867c70b"
+  },
+  {
+   "name": "shuimu-0020.zst",
+   "size": 35395453,
+   "raw": 102773629,
+   "begin": 109176,
+   "end": 115124,
+   "sha256": "7c733244e96bb478f4eeff02fc892086e20473b9766f0474108a06a4a7614866"
+  },
+  {
+   "name": "shuimu-0021.zst",
+   "size": 37927177,
+   "raw": 102764403,
+   "begin": 115124,
+   "end": 120910,
+   "sha256": "af35d98ef443c9539ffcaf3453a98424c9274168d0eb2673d18ca8f842f1b9c0"
+  },
+  {
+   "name": "shuimu-0022.zst",
+   "size": 47503952,
+   "raw": 102763584,
+   "begin": 120910,
+   "end": 126618,
+   "sha256": "3ee93f63ea9468a0018d837ca4d2b35fd5ab01ee2b50585687fdce304d99aaa2"
+  },
+  {
+   "name": "shuimu-0023.zst",
+   "size": 58691947,
+   "raw": 102788149,
+   "begin": 126618,
+   "end": 132489,
+   "sha256": "821c1c10990e86404f4cef72b701b9e160463fa1fef7d0b3c86d871831925180"
+  },
+  {
+   "name": "shuimu-0024.zst",
+   "size": 11337474,
+   "raw": 102793836,
+   "begin": 132489,
+   "end": 136623,
+   "sha256": "507bd3227db11242f5cf6108ae2a8740e484bc231bbec2b0457a9e3a7446fc89"
+  },
+  {
+   "name": "shuimu-0025.zst",
+   "size": 3615577,
+   "raw": 102761674,
+   "begin": 136623,
+   "end": 140697,
+   "sha256": "a15e7cec8a4e70dfa59ac1b3804848e4c3ae79ba90e7a973b450a56d4250d9dd"
+  },
+  {
+   "name": "shuimu-0026.zst",
+   "size": 3374440,
+   "raw": 102778820,
+   "begin": 140697,
+   "end": 145358,
+   "sha256": "b93cab24925c34a900b65d65c3121cbf4be2aebe8ce88d3e74347560c090d10c"
+  },
+  {
+   "name": "shuimu-0027.zst",
+   "size": 40249616,
+   "raw": 102762516,
+   "begin": 145358,
+   "end": 150418,
+   "sha256": "1e4aad110ae8d5d6d6ed6459fa8ce95955e12d9dba6d79c72a3b6cb49c02e4b5"
+  },
+  {
+   "name": "shuimu-0028.zst",
+   "size": 53125543,
+   "raw": 102768583,
+   "begin": 150418,
+   "end": 156927,
+   "sha256": "dd71c1c12d8d9bdfcdd6ff8c7f78fab16b97271ff1f63db91a60275d55c2605d"
+  },
+  {
+   "name": "shuimu-0029.zst",
+   "size": 42984743,
+   "raw": 102762568,
+   "begin": 156927,
+   "end": 162352,
+   "sha256": "94d44fcc4dad86c09d2b8d6c83e2b131984f270ae932a95c8f499eb191aafd59"
+  },
+  {
+   "name": "shuimu-0030.zst",
+   "size": 41671166,
+   "raw": 102771932,
+   "begin": 162352,
+   "end": 168385,
+   "sha256": "a9a7020f78be91a0c4c7cc1794ebeaccce93fcc8bf123d589b3f07c5c9ffc126"
+  },
+  {
+   "name": "shuimu-0031.zst",
+   "size": 68440321,
+   "raw": 102769984,
+   "begin": 168385,
+   "end": 173923,
+   "sha256": "d699ebc114fff24c2263449038ea87d8f67d1325b471832c8734ba81ec766bce"
+  },
+  {
+   "name": "shuimu-0032.zst",
+   "size": 52222668,
+   "raw": 102766499,
+   "begin": 173923,
+   "end": 178851,
+   "sha256": "9b6b174ff4e5f173d74bd9285220957a582b4e138f3fdeba743dabd363196880"
+  },
+  {
+   "name": "shuimu-0033.zst",
+   "size": 38781005,
+   "raw": 102767064,
+   "begin": 178851,
+   "end": 183632,
+   "sha256": "066eeef945be9c40b4107a9f6100799296961d08738878b6d6e4ac75afa93d9f"
+  },
+  {
+   "name": "shuimu-0034.zst",
+   "size": 44804757,
+   "raw": 102770271,
+   "begin": 183632,
+   "end": 189431,
+   "sha256": "2cab692059e6d8e8166ddf5173fdcabea7140ad087b4e87697817faa8bdbeb00"
+  },
+  {
+   "name": "shuimu-0035.zst",
+   "size": 86230056,
+   "raw": 102762018,
+   "begin": 189431,
+   "end": 195596,
+   "sha256": "e88c0818dd42dbb8b1312f9cdcdac018856ce00b1d00271231d661b4d0f66f09"
+  },
+  {
+   "name": "shuimu-0036.zst",
+   "size": 91987432,
+   "raw": 102763007,
+   "begin": 195596,
+   "end": 201728,
+   "sha256": "49b97de56cd0e6f660240fda526816b1cc5bba9a57b2ed2ede1a9e0e0edb4744"
+  },
+  {
+   "name": "shuimu-0037.zst",
+   "size": 57268430,
+   "raw": 102764472,
+   "begin": 201728,
+   "end": 207101,
+   "sha256": "67bf060e790f768ff8146b900812f4888befa0dbf78093a85ffa2787961b7206"
+  },
+  {
+   "name": "shuimu-0038.zst",
+   "size": 55973598,
+   "raw": 102776141,
+   "begin": 207101,
+   "end": 212443,
+   "sha256": "7774547636aefed4df73892a05459f60043c200fdb316f40e2e26e8a9b40a5dd"
+  },
+  {
+   "name": "shuimu-0039.zst",
+   "size": 35586185,
+   "raw": 102765976,
+   "begin": 212443,
+   "end": 217571,
+   "sha256": "8cc9f276412483fe4f43879e3bb18e4d0cba9aa9c93b5ddf5806c12cb3561e9a"
+  },
+  {
+   "name": "shuimu-0040.zst",
+   "size": 70498995,
+   "raw": 102768062,
+   "begin": 217571,
+   "end": 223262,
+   "sha256": "ceb3c008f7afa389db9ef58abb2ebe6be4b7a2c6f0a72ae5f9ab030912376132"
+  },
+  {
+   "name": "shuimu-0041.zst",
+   "size": 14050288,
+   "raw": 102773997,
+   "begin": 223262,
+   "end": 227566,
+   "sha256": "4729a6d77ee0245b0acb36077d78f2d98c49a10a7ff4d7b7ff3373d36d561964"
+  },
+  {
+   "name": "shuimu-0042.zst",
+   "size": 39215421,
+   "raw": 102773881,
+   "begin": 227566,
+   "end": 232868,
+   "sha256": "38d134f407f836b95623a96fc0d412493fe3bbb0320b02d64b8ce97c4ca79c9b"
+  },
+  {
+   "name": "shuimu-0043.zst",
+   "size": 49698250,
+   "raw": 102770940,
+   "begin": 232868,
+   "end": 237944,
+   "sha256": "ed4f500bf1b158d2c20ba4e8f4aa6c7de69fcf4a5c63536c97dd61caa6f7d9d0"
+  },
+  {
+   "name": "shuimu-0044.zst",
+   "size": 44322016,
+   "raw": 102763846,
+   "begin": 237944,
+   "end": 243281,
+   "sha256": "08924bd2447d61d7e75df27129f5489fa8caacd5681701aa9a956730a39b1236"
+  },
+  {
+   "name": "shuimu-0045.zst",
+   "size": 43875274,
+   "raw": 102774180,
+   "begin": 243281,
+   "end": 248913,
+   "sha256": "2a24e6565eb6c31fc0c27668e8b758009806454ae15d382d9aefd4177f9ac0b2"
+  },
+  {
+   "name": "shuimu-0046.zst",
+   "size": 90967262,
+   "raw": 102776296,
+   "begin": 248913,
+   "end": 255058,
+   "sha256": "f079686a6614e266bf02c74f9c51850d345c681bf091584c711110ba16ed7b82"
+  },
+  {
+   "name": "shuimu-0047.zst",
+   "size": 53175278,
+   "raw": 102763273,
+   "begin": 255058,
+   "end": 260118,
+   "sha256": "e8ae60e116d080c526d1375dfae1e7db734372a2eaf6dafe16e92d99d74f5064"
+  },
+  {
+   "name": "shuimu-0048.zst",
+   "size": 41211313,
+   "raw": 102793614,
+   "begin": 260118,
+   "end": 264990,
+   "sha256": "37d67bceabdb52baeb539d7fb33679e5564dbe99142a2c996bc1128f2dd0ff21"
+  },
+  {
+   "name": "shuimu-0049.zst",
+   "size": 39574064,
+   "raw": 102763375,
+   "begin": 264990,
+   "end": 269954,
+   "sha256": "75125f3de7ac2583e2a14268786587dcf733a6a5e704f38c6dee396e5d01a66e"
+  },
+  {
+   "name": "shuimu-0050.zst",
+   "size": 81658459,
+   "raw": 102764036,
+   "begin": 269954,
+   "end": 275715,
+   "sha256": "92ae6bbff050dfffbcd66fc04c81b7e7688393c2eed731e5d21128a33a79e1e5"
+  },
+  {
+   "name": "shuimu-0051.zst",
+   "size": 22501111,
+   "raw": 102810505,
+   "begin": 275715,
+   "end": 280085,
+   "sha256": "865ad53fd6f48a7af8bc11b1fc781cd296cd9198af2d39bc5957bc38b54c4424"
+  },
+  {
+   "name": "shuimu-0052.zst",
+   "size": 27062610,
+   "raw": 102766535,
+   "begin": 280085,
+   "end": 285399,
+   "sha256": "b26e211d1638890e9aba2b3c0b8815e3b895adf8f54a7650971422f24a62fcb3"
+  },
+  {
+   "name": "shuimu-0053.zst",
+   "size": 35769759,
+   "raw": 102768950,
+   "begin": 285399,
+   "end": 290615,
+   "sha256": "f60687300a20c1a67f0b6d2458e9a1714847eb5204e77c789653c60ab01868dd"
+  },
+  {
+   "name": "shuimu-0054.zst",
+   "size": 60570541,
+   "raw": 102784926,
+   "begin": 290615,
+   "end": 296240,
+   "sha256": "e45e9f9c3f5acf44c0dd8759c7bc099ad9d1db48cd20aad87e8f4825e988ac10"
+  },
+  {
+   "name": "shuimu-0055.zst",
+   "size": 58505016,
+   "raw": 102771529,
+   "begin": 296240,
+   "end": 301797,
+   "sha256": "b6e783cf54fceb6aa2475a389c42abdcd305daa9f4458290786ac614772d9a7c"
+  },
+  {
+   "name": "shuimu-0056.zst",
+   "size": 77468039,
+   "raw": 102771847,
+   "begin": 301797,
+   "end": 307836,
+   "sha256": "c4893b68eaaf44f623a662ffc45c387435427988ac34d11ead04cec006c137ee"
+  },
+  {
+   "name": "shuimu-0057.zst",
+   "size": 71616879,
+   "raw": 102781864,
+   "begin": 307836,
+   "end": 313950,
+   "sha256": "6dbf241a63dfbe9e26ca2b983122f5daac5cd60993ebb5be68e46499ec790227"
+  },
+  {
+   "name": "shuimu-0058.zst",
+   "size": 46337316,
+   "raw": 102785206,
+   "begin": 313950,
+   "end": 319516,
+   "sha256": "587491dd67a14d3dfe99adbe89400e0c577c4f2387f7ce88cd1b9c7451f18e9c"
+  },
+  {
+   "name": "shuimu-0059.zst",
+   "size": 32893621,
+   "raw": 102767077,
+   "begin": 319516,
+   "end": 324618,
+   "sha256": "543afa275259fc083dd67fec2d097e32e74ec4f0719b402a032deb15066b7aa0"
+  },
+  {
+   "name": "shuimu-0060.zst",
+   "size": 38380611,
+   "raw": 102770558,
+   "begin": 324618,
+   "end": 330093,
+   "sha256": "a44a3faf0bd96f5e87813d11bd7bc1f7598684b41d045c367811b41d14a8087d"
+  },
+  {
+   "name": "shuimu-0061.zst",
+   "size": 27585001,
+   "raw": 102770773,
+   "begin": 330093,
+   "end": 334672,
+   "sha256": "df55e1544fd60682167517f129b2af7e567f9dc7064cab2ee268185ddfd29e33"
+  },
+  {
+   "name": "shuimu-0062.zst",
+   "size": 36960342,
+   "raw": 102786661,
+   "begin": 334672,
+   "end": 339193,
+   "sha256": "2500e4e4e05ac00780caa7383dbdd43db0cab57341d104a5aef8a918e4c37a30"
+  },
+  {
+   "name": "shuimu-0063.zst",
+   "size": 14709214,
+   "raw": 102782417,
+   "begin": 339193,
+   "end": 343329,
+   "sha256": "7fc7a0993623627892e3e6464c9ca6b3d64d35657a68fd18552ffae5eaa234a1"
+  },
+  {
+   "name": "shuimu-0064.zst",
+   "size": 35580891,
+   "raw": 102774855,
+   "begin": 343329,
+   "end": 348105,
+   "sha256": "cc1409f901d11c63e81aeebfccdde34c468c8c017fb024107c689548add80d2c"
+  },
+  {
+   "name": "shuimu-0065.zst",
+   "size": 47192315,
+   "raw": 102788572,
+   "begin": 348105,
+   "end": 353465,
+   "sha256": "3741c0b95ed36f64f80590f1b7a93da319a50ca447dc8bbac9bfde2edcd2fed2"
+  },
+  {
+   "name": "shuimu-0066.zst",
+   "size": 30881807,
+   "raw": 102779522,
+   "begin": 353465,
+   "end": 357784,
+   "sha256": "c1efa2f52accabf9a39fc2f5ee6ca702302f47d53e3f32edbb56107652de6a67"
+  },
+  {
+   "name": "shuimu-0067.zst",
+   "size": 15345132,
+   "raw": 102761905,
+   "begin": 357784,
+   "end": 362069,
+   "sha256": "7a99ce1d9b15872334152644715daeafd6b687f56a89d7cb52abb2158e38a7aa"
+  },
+  {
+   "name": "shuimu-0068.zst",
+   "size": 36019270,
+   "raw": 102772836,
+   "begin": 362069,
+   "end": 367143,
+   "sha256": "b221d0a23164b012b688e9d8f9329632376e26fda2457c6f9a7ad413f2a2c9bb"
+  },
+  {
+   "name": "shuimu-0069.zst",
+   "size": 40809239,
+   "raw": 102791340,
+   "begin": 367143,
+   "end": 372092,
+   "sha256": "4a631a8899492f3bf29ca3cee41563948c13878f30818486769a0aefb8b0d5f0"
+  },
+  {
+   "name": "shuimu-0070.zst",
+   "size": 23649686,
+   "raw": 102779200,
+   "begin": 372092,
+   "end": 376125,
+   "sha256": "c4f25bf7075c3e784bfd9185e81ff1f8f2d54e6e40d762dc47b100106c730788"
+  },
+  {
+   "name": "shuimu-0071.zst",
+   "size": 28672715,
+   "raw": 102766121,
+   "begin": 376125,
+   "end": 380374,
+   "sha256": "8714346d19b1722302dd46afaa1e142cac4bea0815d5e796316f7b1369835c4c"
+  },
+  {
+   "name": "shuimu-0072.zst",
+   "size": 21467495,
+   "raw": 102776039,
+   "begin": 380374,
+   "end": 384577,
+   "sha256": "78709461efe34ee227e215896bf51d402e551bd119910bf595fbcf0e70c25f0c"
+  },
+  {
+   "name": "shuimu-0073.zst",
+   "size": 21322008,
+   "raw": 102763600,
+   "begin": 384577,
+   "end": 389048,
+   "sha256": "22cb4b84001a731c7285985d413cd95aa43d00c5f1eba1ef790071424c1fb59e"
+  },
+  {
+   "name": "shuimu-0074.zst",
+   "size": 27498350,
+   "raw": 102775652,
+   "begin": 389048,
+   "end": 393403,
+   "sha256": "a1dc0103543b3c35e178e448f39d32fe7a67f2526fe44eb5ed1fc587a4f40ef7"
+  },
+  {
+   "name": "shuimu-0075.zst",
+   "size": 39926443,
+   "raw": 102760898,
+   "begin": 393403,
+   "end": 398539,
+   "sha256": "60fbaacf5397a53e4f8aea2a099eedf73f3f52b1e5ffa8732fd222b4c0440a46"
+  },
+  {
+   "name": "shuimu-0076.zst",
+   "size": 52939191,
+   "raw": 102774005,
+   "begin": 398539,
+   "end": 403985,
+   "sha256": "d6391247c0666c9142daf9550b5217c2e06269ebf70b6306a010ab9d4954eea4"
+  },
+  {
+   "name": "shuimu-0077.zst",
+   "size": 45186863,
+   "raw": 102806679,
+   "begin": 403985,
+   "end": 408743,
+   "sha256": "f2772ac9d6712e222c582b90e0f2e590d1ed85fa154e1af64b9dfb5c4ec3e43a"
+  },
+  {
+   "name": "shuimu-0078.zst",
+   "size": 35651571,
+   "raw": 102796213,
+   "begin": 408743,
+   "end": 413428,
+   "sha256": "1ec80fac0999c775ae68ef6d2882548ef644aacc95bd7417a47bdb8d85cab6b7"
+  },
+  {
+   "name": "shuimu-0079.zst",
+   "size": 29586194,
+   "raw": 102773451,
+   "begin": 413428,
+   "end": 417896,
+   "sha256": "5eb8e0401d3292b377d234ff8ce99467d02f933bf0b33d42b1e754aea48cb96b"
+  },
+  {
+   "name": "shuimu-0080.zst",
+   "size": 25696282,
+   "raw": 102769428,
+   "begin": 417896,
+   "end": 421820,
+   "sha256": "7bdbf1a6c73eae3e1b0f6a8078b5d9afbfdd664ce2192d77d396fb626ff7ed44"
+  },
+  {
+   "name": "shuimu-0081.zst",
+   "size": 39737213,
+   "raw": 102778700,
+   "begin": 421820,
+   "end": 426031,
+   "sha256": "69b57bd2f41e8c8777144ba48e1a9071097770da5ed8b25447c485f23e064e23"
+  },
+  {
+   "name": "shuimu-0082.zst",
+   "size": 29924665,
+   "raw": 102761414,
+   "begin": 426031,
+   "end": 430942,
+   "sha256": "70327f50b7cbadda9e55ae1a93a8a3e6d21d6b7f87fefa11ba0e6ee35dbb5f14"
+  },
+  {
+   "name": "shuimu-0083.zst",
+   "size": 21946804,
+   "raw": 102778418,
+   "begin": 430942,
+   "end": 435480,
+   "sha256": "19af8a834ff7f0b8ccfc9451b7344f80981ea8f6f004e1cd1174d1e8ca05fa21"
+  },
+  {
+   "name": "shuimu-0084.zst",
+   "size": 33190981,
+   "raw": 102795836,
+   "begin": 435480,
+   "end": 440023,
+   "sha256": "d8dd25b557da43e0340be5c4583c5f708d96aa04760ac9e4ef7e8fe247471358"
+  },
+  {
+   "name": "shuimu-0085.zst",
+   "size": 34951073,
+   "raw": 102821386,
+   "begin": 440023,
+   "end": 444469,
+   "sha256": "a35fde5d9f0cea0317e6845007c050a73537c39ac57f557b9cf53bc188477860"
+  },
+  {
+   "name": "shuimu-0086.zst",
+   "size": 39400265,
+   "raw": 102764232,
+   "begin": 444469,
+   "end": 449015,
+   "sha256": "85303e9e77370bcc92761ea4cb674722f5215de23b4545fb9b583acbd1ce3bd0"
+  },
+  {
+   "name": "shuimu-0087.zst",
+   "size": 71972138,
+   "raw": 102762642,
+   "begin": 449015,
+   "end": 454484,
+   "sha256": "759258788819568b861ef76f4b276ee0c9acbe5f8e63d38b5278835bfdb80cee"
+  },
+  {
+   "name": "shuimu-0088.zst",
+   "size": 28807556,
+   "raw": 102789293,
+   "begin": 454484,
+   "end": 458537,
+   "sha256": "2dc188e2d6db938128426bc49a112c44437fbdc1931606307a0027351bc8372e"
+  },
+  {
+   "name": "shuimu-0089.zst",
+   "size": 28473703,
+   "raw": 102794070,
+   "begin": 458537,
+   "end": 462482,
+   "sha256": "48971fdb88356421f7e5eaf45fd27eb2a9114b7a649a3bdb95178d009c60eaa4"
+  },
+  {
+   "name": "shuimu-0090.zst",
+   "size": 30136100,
+   "raw": 102764419,
+   "begin": 462482,
+   "end": 467219,
+   "sha256": "9f8595714cd7f37b7aa51aa798c154132fc986e9286f835adef4d08efb1215d1"
+  },
+  {
+   "name": "shuimu-0091.zst",
+   "size": 19154627,
+   "raw": 86767645,
+   "begin": 467219,
+   "end": 470745,
+   "sha256": "dc274d516f662cced9020ce365e02e07a99726f654fc505fb1ec1a17fce9397a"
+  },
+  {
+   "name": "shuimu-0092.zst",
+   "size": 5281668,
+   "raw": 102763381,
+   "begin": 470745,
+   "end": 477743,
+   "sha256": "0d7255f26c8b7e0af7f38e7e70e691702553f41bbec3b5a637d8d5299df15005"
+  },
+  {
+   "name": "shuimu-0093.zst",
+   "size": 40027068,
+   "raw": 102765967,
+   "begin": 477743,
+   "end": 483191,
+   "sha256": "5fd4c95c658b0802598ab41a364d391bf80ad20c1ef126a7f6c917db287659f7"
+  },
+  {
+   "name": "shuimu-0094.zst",
+   "size": 29783917,
+   "raw": 102762619,
+   "begin": 483191,
+   "end": 487922,
+   "sha256": "2340d4e9d747d8560e30f42352a6f372606e6df5255e336e345dfc345fb9b29c"
+  },
+  {
+   "name": "shuimu-0095.zst",
+   "size": 20018284,
+   "raw": 102767187,
+   "begin": 487922,
+   "end": 491722,
+   "sha256": "73a735c8b7350fd1737826ca677537f8a34771f8de925ca17d3a4ba473091fe4"
+  },
+  {
+   "name": "shuimu-0096.zst",
+   "size": 32724347,
+   "raw": 102766447,
+   "begin": 491722,
+   "end": 496446,
+   "sha256": "769099cd94aeae76136618c7f5031ed6a1acca3c85dae2138aaa4d49cce151be"
+  },
+  {
+   "name": "shuimu-0097.zst",
+   "size": 25195973,
+   "raw": 102763431,
+   "begin": 496446,
+   "end": 500634,
+   "sha256": "c260c132d21a20b4fd6f180303151b76a33fbad255c2e9743ac9c6bd8d266cb4"
+  },
+  {
+   "name": "shuimu-0098.zst",
+   "size": 41623139,
+   "raw": 102772479,
+   "begin": 500634,
+   "end": 506132,
+   "sha256": "0ecfd7db59df0705e41b20ef79f6492062096dd56550eede6b3fbe43c9d40b0d"
+  },
+  {
+   "name": "shuimu-0099.zst",
+   "size": 29152401,
+   "raw": 102768875,
+   "begin": 506132,
+   "end": 511028,
+   "sha256": "b224c8ebf4aedde1f16e9cb1d04750bff2ffea89836778e826d3f92a9547615a"
+  },
+  {
+   "name": "shuimu-0100.zst",
+   "size": 36983540,
+   "raw": 102761329,
+   "begin": 511028,
+   "end": 516178,
+   "sha256": "199c2b79901d4f9c50dc992e4edd27f23bb3c82e5faffb63b6ff29fc469aeb2b"
+  },
+  {
+   "name": "shuimu-0101.zst",
+   "size": 29329916,
+   "raw": 102794522,
+   "begin": 516178,
+   "end": 520787,
+   "sha256": "7d7d303520cbaf98d3bab74b4ff9fa779b6c02b894b2d54a3cf072dc86abc139"
+  },
+  {
+   "name": "shuimu-0102.zst",
+   "size": 25957922,
+   "raw": 102770195,
+   "begin": 520787,
+   "end": 525204,
+   "sha256": "2a33e775f1b810e3c2b8528e1faba623d66dfc1c16312c6eac5f508d78ac7554"
+  },
+  {
+   "name": "shuimu-0103.zst",
+   "size": 29519421,
+   "raw": 102790838,
+   "begin": 525204,
+   "end": 530085,
+   "sha256": "e2e44e2869b2382124f84257155f5d40cbfc9e8b9c77ff0b9b76f377f634b5d8"
+  },
+  {
+   "name": "shuimu-0104.zst",
+   "size": 40317717,
+   "raw": 102807165,
+   "begin": 530085,
+   "end": 534390,
+   "sha256": "db499d255508b2295f20b4f271b1191aff9272bc41ec48b232431615e912e81f"
+  },
+  {
+   "name": "shuimu-0105.zst",
+   "size": 80718727,
+   "raw": 102761172,
+   "begin": 534390,
+   "end": 539846,
+   "sha256": "3e8fe4e48da3728d66b82427b2c054751a1a4ef64ffb7f053d676c8704efad28"
+  },
+  {
+   "name": "shuimu-0106.zst",
+   "size": 49227148,
+   "raw": 102785057,
+   "begin": 539846,
+   "end": 545195,
+   "sha256": "1e7d3893423480fe9c931a98b200c8a8d845822963a7a41d8c86bb1987f24457"
+  },
+  {
+   "name": "shuimu-0107.zst",
+   "size": 36533487,
+   "raw": 102765143,
+   "begin": 545195,
+   "end": 550201,
+   "sha256": "6406ca8909b815f50cb6ff795282a9362f2d7a0304a5449daf2b0ccc1dab33d6"
+  },
+  {
+   "name": "shuimu-0108.zst",
+   "size": 3910539,
+   "raw": 102766193,
+   "begin": 550201,
+   "end": 554143,
+   "sha256": "eecc8048a505592a954c48ac57d07147d911b546901fde9db02dd0f751dc9971"
+  },
+  {
+   "name": "shuimu-0109.zst",
+   "size": 3807604,
+   "raw": 102766907,
+   "begin": 554143,
+   "end": 557938,
+   "sha256": "8a6af47207bdd4c9a26b41dd37e53f3c49a05f8ebed62888188e7d754b84bd90"
+  },
+  {
+   "name": "shuimu-0110.zst",
+   "size": 3869231,
+   "raw": 102802571,
+   "begin": 557938,
+   "end": 561737,
+   "sha256": "c89dc77070261ee1dfb5334d7304b748ec5da89fcdfe7811d705c04b1ecd44fb"
+  },
+  {
+   "name": "shuimu-0111.zst",
+   "size": 3855633,
+   "raw": 102780246,
+   "begin": 561737,
+   "end": 565498,
+   "sha256": "7c5fe7b1b402aa5fb73761b7c4b0f2a79f39ad8c7f7d26e428d92783df0494a9"
+  },
+  {
+   "name": "shuimu-0112.zst",
+   "size": 3501344,
+   "raw": 102769919,
+   "begin": 565498,
+   "end": 569824,
+   "sha256": "77477c47f5ab94809117cb9b8e007ee4eb582d7892029ad5309f52480d024f24"
+  },
+  {
+   "name": "shuimu-0113.zst",
+   "size": 3811130,
+   "raw": 102772625,
+   "begin": 569824,
+   "end": 573802,
+   "sha256": "f6aeb092683a782d821fd2cf5117b5a12a8af60228b7b17e0793cacc8e9d902b"
+  },
+  {
+   "name": "shuimu-0114.zst",
+   "size": 26815329,
+   "raw": 102787324,
+   "begin": 573802,
+   "end": 580537,
+   "sha256": "f4ff819864c91e61910af960755bb9abb5af081bf1bab11eebb520a0d9e8727e"
+  },
+  {
+   "name": "shuimu-0115.zst",
+   "size": 7536328,
+   "raw": 49146412,
+   "begin": 580537,
+   "end": 582811,
+   "sha256": "9191fea590f7a73fb7004db66efca527915b82b07d1b52d20fc43325f68d4400"
+  }
+ ],
+ "files": {
+  "film/score/exports/final149/music.wav": {
+   "recipe": "music.wav.zst",
+   "size": 57216088,
+   "sha256": "1fa23dba4475d67b4360ab68ed9be2f258ba51490ab0eb8e86a69e70dd4cc912"
+  },
+  "film/sound/final149/fx_mix.wav": {
+   "recipe": "fx_mix.wav.zst",
+   "size": 57216058,
+   "sha256": "44e0c8ad5cfdd94879879f17d8e27a81a02f763cc95953bf9e1c28ae12141f11"
+  },
+  "stage/ReedBell.blend": {
+   "recipe": "ReedBell.blend.zst",
+   "size": 537259009,
+   "sha256": "2ced1b2e1d31633b6b40d42621559faff4549688539e41f2f950034e9511ebc0"
+  },
+  "stage/ReedMaple.blend": {
+   "recipe": "ReedMaple.blend.zst",
+   "size": 2583465376,
+   "sha256": "4276657d4369cdb5dfda242437fa5a4132cd579ad592f3f379dfd3050a487520"
+  },
+  "stage/ReedSign.blend": {
+   "recipe": "ReedSign.blend.zst",
+   "size": 712975183,
+   "sha256": "937c930bd0429271d126323020322c7bdaf92e5808cd69b100d7d36bf44f3a54"
+  },
+  "stage/ReedArch.blend": {
+   "recipe": "ReedArch.blend.zst",
+   "size": 1379544493,
+   "sha256": "f968ecd6add802a94ff2442d32c4087afada055799cd45d608254d262733179e"
+  },
+  "stage/ReedRoad.blend": {
+   "recipe": "ReedRoad.blend.zst",
+   "size": 1690342605,
+   "sha256": "4a96d713284345f653f712b4bff0058bb7cb4474adff81c24e4ae722c5240c25"
+  },
+  "stage/ReedHerQuad.blend": {
+   "recipe": "ReedHerQuad.blend.zst",
+   "size": 1354988103,
+   "sha256": "9c9c119bbe6c1ffed0e0a48b1d069cbe2972195be150b4a38a02d7854f926090"
+  },
+  "stage/ReedLantern.blend": {
+   "recipe": "ReedLantern.blend.zst",
+   "size": 1525052986,
+   "sha256": "0a55c40b6ff2e4d8b9c2f4a6bb6fd551fd155fe0a295b525893731c5e136994e"
+  },
+  "stage/ReedTiles.blend": {
+   "recipe": "ReedTiles.blend.zst",
+   "size": 1112297793,
+   "sha256": "cc58bd6b518327f718e418b19a440641de3da44de78d81c1d5184e8756da9fcb"
+  },
+  "stage/ReedInHall.blend": {
+   "recipe": "ReedInHall.blend.zst",
+   "size": 92820468,
+   "sha256": "b51b4639f611f6bd13db8b1d3a48108d80b6dd617e27a6d8165961b1a266daa9"
+  },
+  "stage/moderndone.blend": {
+   "recipe": "moderndone.blend.zst",
+   "size": 117811991,
+   "sha256": "1ea6a6be608618449a106f1f9f54229f0c926007f1a2314d102e2bf66fd510fa"
+  },
+  "stage/athleticsfinal.blend": {
+   "recipe": "athleticsfinal.blend.zst",
+   "size": 135676496,
+   "sha256": "5c636a7fdb06359015aaa21d3177e44b5f48f0b3f2e7feb28317300b8614120f"
+  },
+  "stage/pearls.blend": {
+   "recipe": "pearls.blend.zst",
+   "size": 112366814,
+   "sha256": "e82ff0ba425a0c823443e9bdd9631ac3b21c7fceef3fed8e2e170288a29e283e"
+  },
+  "stage/classes03.blend": {
+   "recipe": "classes03.blend.zst",
+   "size": 995284953,
+   "sha256": "23fd2e11bd0590a3a46137f7508c4cf86434a872158869a89ba0e2e4567346ea"
+  },
+  "stage/ReedHerNorth.blend": {
+   "recipe": "ReedHerNorth.blend.zst",
+   "size": 1230906189,
+   "sha256": "301ed01f98c16685c9b776827a5aee2d8d26262e7130c347e732f6a924570e13"
+  },
+  "stage/ReedInReading.blend": {
+   "recipe": "ReedInReading.blend.zst",
+   "size": 164069896,
+   "sha256": "e4c96c1a8d3a785ad2851fdfd7611758a9e4988f732b80e711e9dc44aeb8c0a5"
+  },
+  "stage/librariesfinal.blend": {
+   "recipe": "librariesfinal.blend.zst",
+   "size": 163648735,
+   "sha256": "5ee5848d6218ec404860d59efc197037618af1fb6df9607df6183065c51c09a9"
+  },
+  "stage/ReedEduLibrary.blend": {
+   "recipe": "ReedEduLibrary.blend.zst",
+   "size": 882643691,
+   "sha256": "3ada84d0b9f08de7819e8973ecf4badf273db4772d0a534ba6e43d3d3e0b3d3e"
+  },
+  "stage/ReedEduFirst.blend": {
+   "recipe": "ReedEduFirst.blend.zst",
+   "size": 2046668850,
+   "sha256": "53ad62e6075a9566479002703b6f9ad814deaa37566430c68cce774d80bd94bf"
+  },
+  "stage/ReedEduCourt.blend": {
+   "recipe": "ReedEduCourt.blend.zst",
+   "size": 1351408884,
+   "sha256": "361cdda06e2be8bdc6963f91e9b5b25e26ac7a9d287626117f1552621c3fd467"
+  },
+  "stage/ReedEduBridge.blend": {
+   "recipe": "ReedEduBridge.blend.zst",
+   "size": 454632256,
+   "sha256": "62beef504842e02c31894a367f512a6fb605c477d32686070cf8ce8066b6cbd7"
+  },
+  "stage/westgymfinal.blend": {
+   "recipe": "westgymfinal.blend.zst",
+   "size": 140365081,
+   "sha256": "585eaa0ee0fbde947b7923b1fc72d213160081253c6a7c8e28110fd65e7af18a"
+  },
+  "stage/ReedOval.blend": {
+   "recipe": "ReedOval.blend.zst",
+   "size": 619495926,
+   "sha256": "7af688f2885fdae99306dfec600e5d8dde89dd300a43576fa5a5b9dea37b6014"
+  },
+  "stage/ReedZijing.blend": {
+   "recipe": "ReedZijing.blend.zst",
+   "size": 573739042,
+   "sha256": "c9ab4264688ab24e9ece9630c44a3f3f5d825feafa9c4ede989f8dee98311739"
+  },
+  "stage/ReedDining.blend": {
+   "recipe": "ReedDining.blend.zst",
+   "size": 478158765,
+   "sha256": "a2fd70b892fbec3c490ba1d264509315babea1f55a0d9965de005e700e6b7ead"
+  },
+  "stage/ReedHerLake.blend": {
+   "recipe": "ReedHerLake.blend.zst",
+   "size": 1457791376,
+   "sha256": "ac7801468367d02eef3b9596d52392058c0db72883a9f1642f77e024b5fc3252"
+  },
+  "stage/ReedHerSpring.blend": {
+   "recipe": "ReedHerSpring.blend.zst",
+   "size": 1000929728,
+   "sha256": "f210152cdd11ee1d48a9bb14cf33246fedbcf3b5c0c331691a47885b9f59369c"
+  },
+  "stage/ReedPearl.blend": {
+   "recipe": "ReedPearl.blend.zst",
+   "size": 1233912365,
+   "sha256": "a5c26d70548cc3e64c35500c05aa09cad764421b97a385d294c25c30bfe0fb13"
+  },
+  "stage/ReedBird.blend": {
+   "recipe": "ReedBird.blend.zst",
+   "size": 1249255568,
+   "sha256": "0d5de9ab2e61c3d3d8c13610fce7ef5fe9a8ecd8ffca85e0f6d5d5ca9c8d249c"
+  },
+  "stage/ReedBrook.blend": {
+   "recipe": "ReedBrook.blend.zst",
+   "size": 1653690652,
+   "sha256": "e18641aa567b6272b8ddb20f2d6c0b057a924f7a0c7839fb5f0c68c03f6810ac"
+  },
+  "stage/ReedEduHumanities.blend": {
+   "recipe": "ReedEduHumanities.blend.zst",
+   "size": 567568358,
+   "sha256": "4edac6b03eaf589ac66a6e64cdf352863efd147559a68bca2f993608b0615f4b"
+  },
+  "stage/ReedEduNorth.blend": {
+   "recipe": "ReedEduNorth.blend.zst",
+   "size": 699200015,
+   "sha256": "03a38b6378d43f2b05fab58251cb2fab6b6fff6ea23f95a0046d36c39d170bba"
+  },
+  "stage/ReedEduGallery.blend": {
+   "recipe": "ReedEduGallery.blend.zst",
+   "size": 604653851,
+   "sha256": "438064aeeb33d2cbb34c7af33a3440d50b4376d846d5227598fcf41fcc72c37e"
+  },
+  "stage/ReedEduConcert.blend": {
+   "recipe": "ReedEduConcert.blend.zst",
+   "size": 609796195,
+   "sha256": "677534ab475ed2dd45d0ff2208bc9d57ae1cb4083a6f99af79457965356a2e9b"
+  },
+  "stage/ReedPond.blend": {
+   "recipe": "ReedPond.blend.zst",
+   "size": 1590105009,
+   "sha256": "6d289095b98b0949496295729c7fe0269090ec10179df7d18cd894611f5351f6"
+  },
+  "stage/ReedCourt.blend": {
+   "recipe": "ReedCourt.blend.zst",
+   "size": 1103430815,
+   "sha256": "ebbac494770c6df8e3410f930702d2b8c21330229a46e50cd29551df978ce075"
+  },
+  "stage/ReedPan.blend": {
+   "recipe": "ReedPan.blend.zst",
+   "size": 1413167708,
+   "sha256": "d420d558847730141b2efd1354094bd70e4f4c3d881ff1f61e405d4fbc1d5e87"
+  },
+  "Tsinghua.blend": {
+   "recipe": "Tsinghua.blend.zst",
+   "size": 7587174917,
+   "sha256": "fcbf52f6765c53e16d8cf245cdd55b932dcb45b6ef7f30b5015e4e1d489e9e17"
+  }
+ }
+}

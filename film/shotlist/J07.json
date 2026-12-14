@@ -1,0 +1,106 @@
+{
+ "h": 15.86,
+ "day": 275,
+ "profile": "ginkgo",
+ "start": 246,
+ "iris": 5.6,
+ "ease": 0.115,
+ "inertia": 0.29,
+ "spp": 47,
+ "minimum": 10,
+ "noise": 0.0417,
+ "tile": 0,
+ "ev": 0.035,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 2292,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 14,
+ "filter": 1.265,
+ "key": "J07",
+ "title": "东北区 · 蒙民伟科技大楼与罗姆馆",
+ "blend": "stage/ReedEduNorth.blend",
+ "anchor": "ClassNorth",
+ "count": 120,
+ "path": [
+  [
+   -16,
+   -3,
+   -4
+  ],
+  [
+   -5,
+   -1.9,
+   1
+  ],
+  [
+   6,
+   1.7,
+   3
+  ],
+  [
+   17,
+   4.3,
+   3.1
+  ]
+ ],
+ "pan": [
+  [
+   -6,
+   1,
+   0
+  ],
+  [
+   -2,
+   0.9,
+   0
+  ],
+  [
+   2,
+   0,
+   0
+  ],
+  [
+   6,
+   -0.7,
+   0
+  ]
+ ],
+ "mm": [
+  31.9,
+  30.8
+ ],
+ "screen": {
+  "guard": 3.162,
+  "reach": 174,
+  "maxwind": 0.615
+ },
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "origin": [
+  548,
+  362,
+  29
+ ],
+ "aim": [
+  648,
+  429,
+  21
+ ],
+ "shift": 0.0,
+ "phase": 6.489000000000001,
+ "interlude": [
+  "film_grasslight",
+  "film_facade_polish",
+  "film_asphalt8",
+  "film_edu_last8",
+  "film_teaching_east146",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

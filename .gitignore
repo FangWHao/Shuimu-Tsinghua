@@ -12,3 +12,4 @@ film/checks/
 film/exports/
 logs/
 
+*.partial

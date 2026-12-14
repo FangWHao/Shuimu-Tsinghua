@@ -1,0 +1,111 @@
+{
+ "h": 14.31,
+ "day": 274,
+ "profile": "fern",
+ "start": 130,
+ "iris": 3.5,
+ "ease": 0.115,
+ "inertia": 0.63,
+ "spp": 28,
+ "minimum": 6,
+ "noise": 0.0523,
+ "tile": 0,
+ "ev": 0.31,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 1064,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 14,
+ "filter": 1.265,
+ "key": "J03",
+ "title": "六教 · 廊下的光",
+ "blend": "stage/ReedEduBridge.blend",
+ "anchor": "ClassBridge",
+ "count": 120,
+ "path": [
+  [
+   -1.6,
+   -0.26,
+   -5
+  ],
+  [
+   -1.03,
+   -0.14,
+   -1.6
+  ],
+  [
+   -0.08,
+   0.03,
+   1.78
+  ],
+  [
+   0.48,
+   0.27,
+   5.2
+  ]
+ ],
+ "pan": [
+  [
+   -0.53,
+   0.72,
+   0
+  ],
+  [
+   -0.17,
+   0.31,
+   0
+  ],
+  [
+   0.12,
+   -0.15,
+   0
+  ],
+  [
+   0.11,
+   -0.6,
+   0
+  ]
+ ],
+ "mm": [
+  26.7,
+  27.2
+ ],
+ "screen": {
+  "guard": 3.162,
+  "reach": 174,
+  "maxwind": 0.615
+ },
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "origin": [
+  118.89,
+  32.68,
+  1.46
+ ],
+ "aim": [
+  134.65,
+  50.57,
+  4.74
+ ],
+ "shift": 0.0,
+ "phase": 2.781,
+ "focus": [
+  14.4,
+  11.3,
+  10.1
+ ],
+ "interlude": [
+  "film_edu_cast",
+  "film_grasslight",
+  "film_grass_school",
+  "film_j03_finish",
+  "film_arcade8",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

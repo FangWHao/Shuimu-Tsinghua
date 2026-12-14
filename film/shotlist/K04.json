@@ -1,0 +1,94 @@
+{
+ "h": 15.63,
+ "day": 277,
+ "profile": "ginkgo",
+ "start": 116,
+ "iris": 4.28,
+ "ease": 0.195,
+ "inertia": 0.39,
+ "spp": 30,
+ "minimum": 6,
+ "noise": 0.0508,
+ "tile": 0,
+ "ev": -0.12,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 309,
+ "phase": 3.3609999999999998,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 16,
+ "filter": 1.265,
+ "key": "K04",
+ "title": "老图书馆 · 秋藤与高窗",
+ "blend": "stage/ReedHerNorth.blend",
+ "anchor": "OldFront",
+ "count": 120,
+ "path": [
+  [
+   1.34,
+   7.35,
+   1.82
+  ],
+  [
+   -2.99,
+   7.82,
+   4.52
+  ],
+  [
+   -6.63,
+   7.26,
+   7.68
+  ],
+  [
+   -10.68,
+   6.87,
+   10.12
+  ]
+ ],
+ "pan": [
+  [
+   0.7,
+   1.33,
+   0
+  ],
+  [
+   -1.27,
+   1.16,
+   0
+  ],
+  [
+   -3.92,
+   1.4,
+   0
+  ]
+ ],
+ "mm": [
+  37.0,
+  36.1
+ ],
+ "shift": 0.0,
+ "screen": {
+  "guard": 4.2,
+  "reach": 174,
+  "maxwind": 0.615
+ },
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "effects": [
+  "gold",
+  "dust"
+ ],
+ "interlude": [
+  "film_grasslight",
+  "film_pavement8",
+  "film_academy_finish",
+  "film_library_wall146",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

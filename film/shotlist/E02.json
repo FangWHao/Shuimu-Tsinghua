@@ -1,0 +1,87 @@
+{
+ "h": 16.829,
+ "day": 282,
+ "profile": "safflower",
+ "start": 85,
+ "iris": 5.972,
+ "ease": 0.215,
+ "inertia": 0.658,
+ "spp": 34,
+ "minimum": 7,
+ "noise": 0.048,
+ "tile": 0,
+ "ev": 0.061,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 379,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 16,
+ "filter": 1.265,
+ "key": "E02",
+ "title": "主楼 · 日照台阶",
+ "blend": "stage/ReedCourt.blend",
+ "anchor": "MainWest",
+ "count": 156,
+ "path": [
+  [
+   -10.712,
+   -1.78,
+   -6.91
+  ],
+  [
+   -5.082,
+   -0.636,
+   -4.216
+  ],
+  [
+   6.621,
+   1.844,
+   0.77
+  ],
+  [
+   19.164,
+   4.212,
+   5.246
+  ]
+ ],
+ "pan": [
+  [
+   -3.8,
+   0.462,
+   0
+  ],
+  [
+   0.468,
+   0.158,
+   0
+  ],
+  [
+   4.743,
+   1.26,
+   0
+  ]
+ ],
+ "mm": [
+  30.118,
+  32.041
+ ],
+ "screen": {
+  "guard": 6.023,
+  "maxwind": 0.617
+ },
+ "lab": true,
+ "lab_threads": 17,
+ "interlude": [
+  "film_grasslight",
+  "film_asphalt8",
+  "film_pavement8",
+  "film_main_cast8",
+  "film_evening_finish146",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

@@ -1,0 +1,103 @@
+{
+ "h": 15.25,
+ "day": 268,
+ "profile": "katydid",
+ "start": 137,
+ "iris": 5.46,
+ "ease": 0.156,
+ "inertia": 0.123,
+ "spp": 42,
+ "minimum": 9,
+ "noise": 0.0406,
+ "tile": 0,
+ "ev": 0.092,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 406,
+ "bounce": 8,
+ "diffuse": 4,
+ "gloss": 4,
+ "transparent": 14,
+ "filter": 1.265,
+ "key": "I10",
+ "count": 48,
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "threads": 2,
+ "blend": "stage/westgymfinal.blend",
+ "title": "西体育馆 · 老篮球场",
+ "anchor": "WestBasket",
+ "origin": [
+  -558.889717,
+  292.29013,
+  2.277
+ ],
+ "aim": [
+  -565.782634,
+  306.546559,
+  3.777
+ ],
+ "path": [
+  [
+   -0.062,
+   -0.373,
+   -0.056
+  ],
+  [
+   -0.257,
+   -0.438,
+   0.657
+  ],
+  [
+   -0.504,
+   -0.573,
+   1.521
+  ],
+  [
+   -0.647,
+   -0.611,
+   2.321
+  ]
+ ],
+ "pan": [
+  [
+   -0.272,
+   0.105,
+   -0.097
+  ],
+  [
+   0.285,
+   -0.122,
+   0.529
+  ],
+  [
+   1.009,
+   -0.557,
+   1.148
+  ],
+  [
+   1.613,
+   -0.813,
+   1.785
+  ]
+ ],
+ "mm": [
+  20.412,
+  22.1
+ ],
+ "focus": [
+  12.552,
+  14.776,
+  19.521
+ ],
+ "phase": 2.211,
+ "shift": 0.0,
+ "interlude": [
+  "film_west_in11",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

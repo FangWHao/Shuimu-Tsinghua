@@ -1,0 +1,102 @@
+{
+ "h": 14.357,
+ "day": 259,
+ "profile": "katydid",
+ "start": 157,
+ "iris": 5.6,
+ "ease": 0.161,
+ "inertia": 0.147,
+ "spp": 37,
+ "minimum": 8,
+ "noise": 0.043,
+ "tile": 0,
+ "ev": 0.083,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 319,
+ "bounce": 8,
+ "diffuse": 4,
+ "gloss": 4,
+ "transparent": 14,
+ "filter": 1.265,
+ "key": "I04",
+ "count": 48,
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "threads": 2,
+ "blend": "stage/moderndone.blend",
+ "title": "艺术博物馆 · 梭形中庭",
+ "anchor": "ArtHall",
+ "origin": [
+  669.021539,
+  -43.572275,
+  1.857
+ ],
+ "aim": [
+  625.153356,
+  -44.923919,
+  3.944
+ ],
+ "path": [
+  [
+   0.0047,
+   -0.202,
+   2.562
+  ],
+  [
+   0.0046,
+   -0.136,
+   2.957
+  ],
+  [
+   0.0045,
+   -0.015,
+   3.481
+  ],
+  [
+   0.0044,
+   0.119,
+   3.945
+  ]
+ ],
+ "pan": [
+  [
+   -0.001,
+   0.037,
+   0.0
+  ],
+  [
+   -0.001,
+   0.163,
+   0.0
+  ],
+  [
+   -0.001,
+   0.307,
+   0.0
+  ],
+  [
+   -0.001,
+   0.431,
+   0.0
+  ]
+ ],
+ "shift": 0.121,
+ "mm": [
+  13.882,
+  13.934
+ ],
+ "focus": [
+  14.463,
+  12.874
+ ],
+ "interlude": [
+  "film_arts_in9",
+  "film_art_roof149",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

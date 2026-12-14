@@ -1,0 +1,100 @@
+{
+ "h": 14.68,
+ "day": 274,
+ "profile": "katydid",
+ "start": 137,
+ "iris": 2.52,
+ "ease": 0.126,
+ "inertia": 0.112,
+ "spp": 35,
+ "minimum": 8,
+ "noise": 0.044,
+ "tile": 0,
+ "ev": 0.49,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 4106,
+ "bounce": 8,
+ "diffuse": 4,
+ "gloss": 4,
+ "transparent": 14,
+ "filter": 1.265,
+ "key": "I06",
+ "count": 48,
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "blend": "stage/pearls.blend",
+ "title": "第四教学楼 · 红梯与天光",
+ "anchor": "Four",
+ "origin": [
+  -42.426293,
+  14.24001,
+  6.118
+ ],
+ "aim": [
+  -51.265737,
+  14.790076,
+  8.554
+ ],
+ "path": [
+  [
+   -0.708,
+   -0.277,
+   -0.266
+  ],
+  [
+   -0.221,
+   -0.132,
+   -0.146
+  ],
+  [
+   0.28,
+   0.118,
+   0.119
+  ],
+  [
+   0.779,
+   0.326,
+   0.364
+  ]
+ ],
+ "pan": [
+  [
+   -0.218,
+   -0.77,
+   -0.045
+  ],
+  [
+   -0.122,
+   -0.261,
+   -0.014
+  ],
+  [
+   0.096,
+   0.326,
+   0.034
+  ],
+  [
+   0.237,
+   0.828,
+   0.073
+  ]
+ ],
+ "mm": [
+  23.08,
+  23.49
+ ],
+ "focus": [
+  8.73,
+  8.615,
+  8.442
+ ],
+ "interlude": [
+  "film_class_in9",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

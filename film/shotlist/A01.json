@@ -1,0 +1,76 @@
+{
+ "key": "A01",
+ "title": "双峰入画",
+ "blend": "stage/ReedBell.blend",
+ "anchor": "JadeAndGold",
+ "h": 9.363,
+ "day": 282,
+ "profile": "cirrus",
+ "start": 53,
+ "count": 168,
+ "path": [
+  [
+   -11.4,
+   -4.2,
+   -1.1
+  ],
+  [
+   -5.2,
+   -2.47,
+   0.34
+  ],
+  [
+   5.1,
+   1.915,
+   1.96
+  ],
+  [
+   11.9,
+   4.65,
+   1.943
+  ]
+ ],
+ "pan": [
+  [
+   -13.13,
+   12.84,
+   0
+  ],
+  [
+   -6.2,
+   3.47,
+   0
+  ],
+  [
+   3.55,
+   -1.98,
+   0
+  ],
+  [
+   9.667,
+   -5.912,
+   0
+  ]
+ ],
+ "mm": [
+  684,
+  714
+ ],
+ "focus": 4310,
+ "iris": 8,
+ "ease": 0.412,
+ "inertia": 1.14,
+ "spp": 256,
+ "minimum": 28,
+ "noise": 0.0167,
+ "tile": 2048,
+ "ev": 0.164,
+ "shutter": 0.5,
+ "gpudn": true,
+ "compositor": "CPU",
+ "filter": 1.48,
+ "seed": 821,
+ "animated_seed": false,
+ "bounce": 10,
+ "transparent": 16
+}

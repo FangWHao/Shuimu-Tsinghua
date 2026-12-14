@@ -1,0 +1,100 @@
+{
+ "h": 15.617,
+ "day": 282,
+ "profile": "cirrus",
+ "start": 177,
+ "iris": 3.1,
+ "ease": 0.006,
+ "inertia": 2.116,
+ "spp": 26,
+ "minimum": 6,
+ "noise": 0.0541,
+ "tile": 0,
+ "ev": 0.025,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 391,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 16,
+ "filter": 1.265,
+ "key": "B03",
+ "title": "下课之后",
+ "blend": "stage/ReedArch.blend",
+ "anchor": "GateLife",
+ "count": 84,
+ "origin": [
+  -329.452,
+  -156.654,
+  0.482
+ ],
+ "aim": [
+  -328.912,
+  -152.653,
+  0.624
+ ],
+ "mm": [
+  58.275,
+  58.823
+ ],
+ "path": [
+  [
+   4.59004,
+   0.03,
+   1.61646
+  ],
+  [
+   1.63463,
+   -0.025,
+   0.97237
+  ],
+  [
+   -1.69139,
+   -0.061,
+   -1.01535
+  ],
+  [
+   -4.86719,
+   0.04,
+   -2.43387
+  ]
+ ],
+ "pan": [
+  [
+   5.68776,
+   0.019,
+   1.7969
+  ],
+  [
+   2.00214,
+   -0.052,
+   1.23994
+  ],
+  [
+   -1.99497,
+   0.015,
+   -0.76975
+  ],
+  [
+   -5.84729,
+   -0.049,
+   -2.61862
+  ]
+ ],
+ "screen": {
+  "guard": 3.8,
+  "maxwind": 0.617
+ },
+ "interlude": [
+  "film_cycle",
+  "film_grasslight",
+  "film_asphalt8",
+  "film_pavement8"
+ ],
+ "lab": true,
+ "lab_threads": 17,
+ "rgb16": true
+}

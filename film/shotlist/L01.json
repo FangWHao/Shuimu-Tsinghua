@@ -1,0 +1,95 @@
+{
+ "h": 9.76,
+ "day": 280,
+ "profile": "cirrus",
+ "start": 76,
+ "iris": 9.91,
+ "ease": 0.265,
+ "inertia": 0.211,
+ "spp": 26,
+ "minimum": 6,
+ "noise": 0.0541,
+ "tile": 0,
+ "ev": 0.182,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 802,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 16,
+ "filter": 1.265,
+ "key": "L01",
+ "title": "清华大学 · 北京主校区",
+ "origin": [
+  1099,
+  -2228,
+  2146
+ ],
+ "aim": [
+  56,
+  197,
+  25
+ ],
+ "blend": "stage/ReedMaple.blend",
+ "anchor": "Campus",
+ "count": 120,
+ "mm": [
+  45.76,
+  47.8
+ ],
+ "lab": true,
+ "lab_threads": 17,
+ "screen": {
+  "guard": 8.2,
+  "maxwind": 0.62
+ },
+ "path": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   -57,
+   20,
+   43
+  ],
+  [
+   -114,
+   33,
+   102
+  ],
+  [
+   -154,
+   39,
+   172
+  ]
+ ],
+ "pan": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   -23,
+   0,
+   -25
+  ],
+  [
+   -75,
+   -3,
+   -63
+  ]
+ ],
+ "interlude": [
+  "film_grasslight",
+  "film_grass_air",
+  "film_altitude8",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

@@ -1,0 +1,139 @@
+[
+  {
+    "id": "bark_willow_02",
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "url": "https://polyhaven.com/a/bark_willow_02",
+    "license": "CC0",
+    "dimensions": [
+      2150.0000953674316,
+      2150.0000953674316
+    ],
+    "files": {
+      "Diffuse": {
+        "size": 4010319,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_willow_02/bark_willow_02_diff_2k.jpg",
+        "md5": "c6bc363160c1e91d7af4b579dd0345f4"
+      },
+      "Rough": {
+        "size": 498100,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow_02/bark_willow_02_rough_1k.jpg",
+        "md5": "ab7b9a693d9edcfeaa606b7219c64193"
+      },
+      "Displacement": {
+        "size": 1639832,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_willow_02/bark_willow_02_disp_2k.jpg",
+        "md5": "c4668773e5fbe7ad5d4f209c130db433"
+      },
+      "AO": {
+        "size": 979197,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow_02/bark_willow_02_ao_1k.jpg",
+        "md5": "1ecca1731bf27a555eb5c21339ab16ce"
+      }
+    }
+  },
+  {
+    "id": "bark_brown_01",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "url": "https://polyhaven.com/a/bark_brown_01",
+    "license": "CC0",
+    "dimensions": [
+      999.9990463256836,
+      999.998927116394
+    ],
+    "files": {
+      "Diffuse": {
+        "size": 2667267,
+        "md5": "844daf37120a327bb77ac907102d69c0",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_brown_01/bark_brown_01_diff_2k.jpg"
+      },
+      "Rough": {
+        "size": 201307,
+        "md5": "b7a1aa42ecf0b30aba7f587769d13910",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_01/bark_brown_01_rough_1k.jpg"
+      },
+      "Displacement": {
+        "size": 561899,
+        "md5": "522291340d5d7822be51c115379a21eb",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_brown_01/bark_brown_01_disp_2k.jpg"
+      },
+      "AO": {
+        "size": 536964,
+        "md5": "71b89b5ff3947eec31970e6f137dd986",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_01/bark_brown_01_ao_1k.jpg"
+      }
+    }
+  },
+  {
+    "id": "bark_brown_02",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "url": "https://polyhaven.com/a/bark_brown_02",
+    "license": "CC0",
+    "dimensions": [
+      999.9990463256836,
+      999.998927116394
+    ],
+    "files": {
+      "Diffuse": {
+        "size": 2356592,
+        "md5": "11a2a6039bb5b93f12dcf1689838545b",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_brown_02/bark_brown_02_diff_2k.jpg"
+      },
+      "Rough": {
+        "size": 337946,
+        "md5": "bbcde696e5b9418cdcb2abe638965417",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_rough_1k.jpg"
+      },
+      "Displacement": {
+        "size": 534990,
+        "md5": "03119b2b95dc7e8e8821cbccc2d1e5e4",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_brown_02/bark_brown_02_disp_2k.jpg"
+      },
+      "AO": {
+        "size": 514586,
+        "md5": "6034e9a388be7d4774da4671993ebb61",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_ao_1k.jpg"
+      }
+    }
+  },
+  {
+    "id": "bark_willow",
+    "authors": {
+      "Dario Barresi": "Processing",
+      "Dimitrios Savva": "Photography"
+    },
+    "url": "https://polyhaven.com/a/bark_willow",
+    "license": "CC0",
+    "dimensions": [
+      1000,
+      1000
+    ],
+    "files": {
+      "Diffuse": {
+        "size": 3154082,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_willow/bark_willow_diff_2k.jpg",
+        "md5": "83d9b8f937142151313dc21270ff15f9"
+      },
+      "Rough": {
+        "size": 372597,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow/bark_willow_rough_1k.jpg",
+        "md5": "794115a3942e6e435274aabfa0967818"
+      },
+      "Displacement": {
+        "size": 1212681,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_willow/bark_willow_disp_2k.jpg",
+        "md5": "872acf5178628554c888b2869f99fdff"
+      },
+      "AO": {
+        "size": 989889,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow/bark_willow_ao_1k.jpg",
+        "md5": "c572a58a48b4403a20dbe9a8be42ad21"
+      }
+    }
+  }
+]

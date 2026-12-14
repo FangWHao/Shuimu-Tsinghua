@@ -1,0 +1,96 @@
+{
+ "h": 14.51,
+ "day": 277,
+ "profile": "ginkgo",
+ "start": 85,
+ "iris": 3.7,
+ "ease": 0.195,
+ "inertia": 0.39,
+ "spp": 39,
+ "minimum": 8,
+ "noise": 0.0452,
+ "tile": 0,
+ "ev": 0.251,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 383,
+ "phase": 4.621,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 16,
+ "filter": 1.265,
+ "key": "K06",
+ "title": "工字厅 · 庭前疏影",
+ "blend": "stage/ReedHerLake.blend",
+ "anchor": "Gongzi",
+ "count": 120,
+ "path": [
+  [
+   -1.92,
+   -0.32,
+   -1.86
+  ],
+  [
+   -1.15,
+   -0.15,
+   -0.34
+  ],
+  [
+   0.53,
+   0.01,
+   0.47
+  ],
+  [
+   1.58,
+   0.27,
+   1.92
+  ]
+ ],
+ "pan": [
+  [
+   -1.07,
+   -0.12,
+   0
+  ],
+  [
+   0.35,
+   0.012,
+   0
+  ],
+  [
+   0.71,
+   0.1,
+   0
+  ]
+ ],
+ "mm": [
+  29.4,
+  31.26
+ ],
+ "shift": 0.0,
+ "screen": {
+  "guard": 4.2,
+  "reach": 174,
+  "maxwind": 0.615
+ },
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "effects": [
+  "gold",
+  "dust"
+ ],
+ "interlude": [
+  "film_grasslight",
+  "film_grass_court",
+  "film_court_cleanup",
+  "film_pavement8",
+  "film_palace_last8",
+  "film_terrace_mums149",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

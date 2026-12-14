@@ -1,0 +1,106 @@
+{
+ "h": 15.87,
+ "day": 277,
+ "profile": "fern",
+ "start": 188,
+ "iris": 4.0,
+ "ease": 0.115,
+ "inertia": 0.29,
+ "spp": 41,
+ "minimum": 9,
+ "noise": 0.0442,
+ "tile": 0,
+ "ev": -0.055,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 1678,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 14,
+ "filter": 1.265,
+ "key": "J05",
+ "title": "新清华学堂与蒙民伟音乐厅 · 百年广场",
+ "blend": "stage/ReedEduConcert.blend",
+ "anchor": "ClassConcert",
+ "count": 120,
+ "path": [
+  [
+   -11,
+   4.1,
+   -5
+  ],
+  [
+   -3,
+   1,
+   0
+  ],
+  [
+   5,
+   -2,
+   4.8
+  ],
+  [
+   11,
+   -6.1,
+   9
+  ]
+ ],
+ "pan": [
+  [
+   -4,
+   -0.25,
+   0
+  ],
+  [
+   -1,
+   0,
+   0
+  ],
+  [
+   2,
+   -0.3,
+   0
+  ],
+  [
+   5,
+   -0.6,
+   0
+  ]
+ ],
+ "mm": [
+  28.2,
+  29.3
+ ],
+ "screen": {
+  "guard": 3.162,
+  "reach": 174,
+  "maxwind": 0.615
+ },
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "origin": [
+  1,
+  -107,
+  14
+ ],
+ "aim": [
+  72,
+  -68,
+  10
+ ],
+ "shift": 0.0,
+ "phase": 4.635,
+ "interlude": [
+  "film_edu_cast",
+  "film_grasslight",
+  "film_facade_polish",
+  "film_edu_last8",
+  "film_arts_finish146",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

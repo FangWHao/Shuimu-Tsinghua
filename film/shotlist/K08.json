@@ -1,0 +1,96 @@
+{
+ "h": 15.78,
+ "day": 277,
+ "profile": "ginkgo",
+ "start": 254,
+ "iris": 4.31,
+ "ease": 0.195,
+ "inertia": 0.39,
+ "spp": 30,
+ "minimum": 6,
+ "noise": 0.0508,
+ "tile": 0,
+ "ev": -0.24,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 457,
+ "phase": 5.881,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 16,
+ "filter": 1.265,
+ "key": "K08",
+ "title": "近春园 · 临漪榭与长廊",
+ "blend": "stage/ReedHerSpring.blend",
+ "anchor": "Linyi",
+ "count": 120,
+ "path": [
+  [
+   -4.33,
+   -1.08,
+   3.73
+  ],
+  [
+   -1.93,
+   -1.12,
+   1.47
+  ],
+  [
+   1.62,
+   -0.59,
+   -0.41
+  ],
+  [
+   4.12,
+   0.33,
+   -2.42
+  ]
+ ],
+ "pan": [
+  [
+   1.71,
+   -0.42,
+   0
+  ],
+  [
+   0.64,
+   -0.44,
+   0
+  ],
+  [
+   -0.62,
+   -0.1,
+   0
+  ]
+ ],
+ "mm": [
+  35.0,
+  30.32
+ ],
+ "shift": 0.0,
+ "screen": {
+  "guard": 10.0,
+  "reach": 185,
+  "maxwind": 0.51
+ },
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "effects": [
+  "dust"
+ ],
+ "floor": -0.7,
+ "interlude": [
+  "film_grasslight",
+  "film_pond8",
+  "film_waterclock8",
+  "film_pavement8",
+  "film_palace_last8",
+  "film_lotusbay146",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

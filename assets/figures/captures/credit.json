@@ -1,0 +1,292 @@
+{
+  "light": {
+    "key": "light",
+    "pose": "HSR0028-Body-055",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0028/HSR0028-Body-055/scans/HSR0028-Body-055-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "276497619658428bf54b2dd9c73bdfc961122ab667328f702d524adc2d360004",
+    "faces": 10000,
+    "texture_width": 2048
+  },
+  "wool": {
+    "key": "wool",
+    "pose": "HSR0028-Body-010",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0028/HSR0028-Body-010/scans/HSR0028-Body-010-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "e481bfbd2ae4f029d6afde7fca15f2ecd4601c449972a0177679dd68beb9ff3e",
+    "faces": 10012,
+    "texture_width": 2048
+  },
+  "drape": {
+    "key": "drape",
+    "pose": "HSR0028-Body-021",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0028/HSR0028-Body-021/scans/HSR0028-Body-021-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "d7015592de1b81251505fe14ec299c15e9343cd08df4ca8f0a43f8cc3adbdbaf",
+    "faces": 10009,
+    "texture_width": 1024
+  },
+  "sunhat": {
+    "key": "sunhat",
+    "pose": "HSR0081-Body-011",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0081/HSR0081-Body-011/scans/HSR0081-Body-011-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "4600ff8d0cf768c1c082649c012ee6a1b927620d32af3b6a0c2613d7b61b4943",
+    "faces": 10000,
+    "texture_width": 1024
+  },
+  "jacket": {
+    "key": "jacket",
+    "pose": "HSR0081-Body-014",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0081/HSR0081-Body-014/scans/HSR0081-Body-014-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "de2c14160ed55c72429e6262c3afbd45dc1f5ad2db58ddb6602a7fd138bb4035",
+    "faces": 10004,
+    "texture_width": 2048
+  },
+  "green": {
+    "key": "green",
+    "pose": "HSR0102-Body-022",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0102/HSR0102-Body-022/scans/HSR0102-Body-022-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "ecdd704f205f3d4ab7022a80103fbaa99cd2dfef0fd28d32c508331dfed6d6cf",
+    "faces": 9994,
+    "texture_width": 1024
+  },
+  "letter": {
+    "key": "letter",
+    "pose": "HSR0042-Body-008",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0042/HSR0042-Body-008/scans/HSR0042-Body-008-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "0ce47bee657cf29fe9fba91d1b1674f20cbd92500b5ee6a98d0f1cfe03a21420",
+    "faces": 10006,
+    "texture_width": 1024
+  },
+  "sweater": {
+    "key": "sweater",
+    "pose": "HSR0040-Body-032",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0040/HSR0040-Body-032/scans/HSR0040-Body-032-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "8a6097840044f0f170260e2121a9368e54b39d933f491686590a30ec1a193f51",
+    "faces": 9994,
+    "texture_width": 1024
+  },
+  "denim": {
+    "key": "denim",
+    "pose": "HSR0023-Body-017",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0023/HSR0023-Body-017/scans/HSR0023-Body-017-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "716308ed659ee0cea54751df1204913ee98c48fc3e50aeddda2bfda08ded8ac5",
+    "faces": 9998,
+    "texture_width": 1024
+  },
+  "jeans": {
+    "key": "jeans",
+    "pose": "HSR0028-Body-058",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0028/HSR0028-Body-058/scans/HSR0028-Body-058-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "a1015cd686685a252a13d6f9023b3d7aa66d0847c54f6b3a62b774b483870488",
+    "faces": 9976,
+    "texture_width": 2048
+  },
+  "boots": {
+    "key": "boots",
+    "pose": "HSR0015-Body-023",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0015/HSR0015-Body-023/scans/HSR0015-Body-023-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "00dca2546189fe0482897f233dbe1bc74deca634c5a3d2d10792f22503d60ed1",
+    "faces": 9986,
+    "texture_width": 2048
+  },
+  "walkcoat": {
+    "key": "walkcoat",
+    "pose": "HSR0042-Body-011",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0042/HSR0042-Body-011/scans/HSR0042-Body-011-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "4f0322689a1a8c2b059b892bcc7f0679d91f21fc52564c6cb632c714a81e9248",
+    "faces": 10008,
+    "texture_width": 1024
+  },
+  "marine": {
+    "key": "marine",
+    "pose": "HSR0040-Body-037",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0040/HSR0040-Body-037/scans/HSR0040-Body-037-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "f30b1573c6d381543d68d29de3f01ca65ec88d6109969640c9691f6d95a84e66",
+    "faces": 9998,
+    "texture_width": 2048
+  },
+  "trail": {
+    "key": "trail",
+    "pose": "HSR0027-Body-025",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0027/HSR0027-Body-025/scans/HSR0027-Body-025-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "8f844bbd0e3a780f1b116e4aeb1d4f8aff5016a876fe3480cfe77bc8c0bd2305",
+    "faces": 10003,
+    "texture_width": 1024
+  },
+  "puffer": {
+    "key": "puffer",
+    "pose": "HSR0015-Body-009",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0015/HSR0015-Body-009/scans/HSR0015-Body-009-Scan-LOD2.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "52bb322f9a50577a13bdeb888e4bbf37295e92b4d03e510531d611911120645a",
+    "faces": 10002,
+    "texture_width": 1024
+  },
+  "lightHD": {
+    "key": "lightHD",
+    "pose": "HSR0028-Body-055",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0028/HSR0028-Body-055/scans/HSR0028-Body-055-Scan-LOD1.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "132aebd4f86a841c67fbd4d470fa7583c5091bc6c51ca2bba55b7ffc92ad5e55",
+    "faces": 99965,
+    "texture_width": 2048
+  },
+  "woolHD": {
+    "key": "woolHD",
+    "pose": "HSR0028-Body-010",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0028/HSR0028-Body-010/scans/HSR0028-Body-010-Scan-LOD1.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "15d9120030ad0b3aa7ff31dcba6e9945a2e377c925486483383c316892de75b5",
+    "faces": 100021,
+    "texture_width": 2048
+  },
+  "jacketHD": {
+    "key": "jacketHD",
+    "pose": "HSR0081-Body-014",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0081/HSR0081-Body-014/scans/HSR0081-Body-014-Scan-LOD1.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "fce440b41843083989171a1d3acd9a5867c7250626377644b2ecd7e88df1d1eb",
+    "faces": 99992,
+    "texture_width": 2048
+  },
+  "greenHD": {
+    "key": "greenHD",
+    "pose": "HSR0102-Body-022",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0102/HSR0102-Body-022/scans/HSR0102-Body-022-Scan-LOD1.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "632856b567a92d14aa9509c584bef5d4a0ca52e5439b8e6754eda0ca05de3f1f",
+    "faces": 100004,
+    "texture_width": 1024
+  },
+  "sweaterHD": {
+    "key": "sweaterHD",
+    "pose": "HSR0040-Body-032",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0040/HSR0040-Body-032/scans/HSR0040-Body-032-Scan-LOD1.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "3a3c150ec91acbdc8ad912c9984c100e7572752c719808f531599086cf421420",
+    "faces": 100016,
+    "texture_width": 2048
+  },
+  "jeansHD": {
+    "key": "jeansHD",
+    "pose": "HSR0028-Body-058",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0028/HSR0028-Body-058/scans/HSR0028-Body-058-Scan-LOD1.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "c8819682a3bc34b35250e0b336d0f6fd5aa1fd022ecb565b281b71868a77a7d3",
+    "faces": 99920,
+    "texture_width": 2048
+  },
+  "bootsHD": {
+    "key": "bootsHD",
+    "pose": "HSR0015-Body-023",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0015/HSR0015-Body-023/scans/HSR0015-Body-023-Scan-LOD1.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "bf11d248945efb31e523ad1bee07c0bdf4fa9d0fc81217a288a7ee96ddfdd8bb",
+    "faces": 99906,
+    "texture_width": 2048
+  },
+  "marineHD": {
+    "key": "marineHD",
+    "pose": "HSR0040-Body-037",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0040/HSR0040-Body-037/scans/HSR0040-Body-037-Scan-LOD1.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "7bc87b6938691a0bf537b867429b8279cc5c2090a2cb3632ef587d203b26aa8c",
+    "faces": 99980,
+    "texture_width": 2048
+  },
+  "walkcoatHD": {
+    "key": "walkcoatHD",
+    "pose": "HSR0042-Body-011",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0042/HSR0042-Body-011/scans/HSR0042-Body-011-Scan-LOD1.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "c35f75ce2faeb1703a611110e296bafd458e2c6bf6456472d11d57011e2ae8d4",
+    "faces": 99994,
+    "texture_width": 2048
+  },
+  "sunhatHD": {
+    "key": "sunhatHD",
+    "pose": "HSR0081-Body-011",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0081/HSR0081-Body-011/scans/HSR0081-Body-011-Scan-LOD1.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "a3def1c0ecb6f288ac8e126402f62e633dd1b3ef48a5228885ed63401d98c924",
+    "faces": 100002,
+    "texture_width": 2048
+  },
+  "trailHD": {
+    "key": "trailHD",
+    "pose": "HSR0027-Body-025",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0027/HSR0027-Body-025/scans/HSR0027-Body-025-Scan-LOD1.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "c23db1c8253a6f32cb0706466061946c7a405f9427078c44b7714fc86090b7df",
+    "faces": 100012,
+    "texture_width": 2048
+  },
+  "letterHD": {
+    "key": "letterHD",
+    "pose": "HSR0042-Body-008",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0042/HSR0042-Body-008/scans/HSR0042-Body-008-Scan-LOD1.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "113282f80ab335fb528a6e9d79f32144958438c57160f4bf2f41612dde4e42ab",
+    "faces": 100030,
+    "texture_width": 2048
+  },
+  "pufferHD": {
+    "key": "pufferHD",
+    "pose": "HSR0015-Body-009",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0015/HSR0015-Body-009/scans/HSR0015-Body-009-Scan-LOD1.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "a90f6ae81b35b94db19caf9e5888084260ad16841ca575226eda48128269728e",
+    "faces": 99998,
+    "texture_width": 2048
+  },
+  "denimHD": {
+    "key": "denimHD",
+    "pose": "HSR0023-Body-017",
+    "credit": "Digital Reality Lab, HSRD-100 (2025), CC BY 4.0; UV repack + pose adjustments",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/blob/main/data/HSR0023/HSR0023-Body-017/scans/HSR0023-Body-017-Scan-LOD1.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "ff08db840cff8e57cb99a66b559f4f3b4fe7bef2636bc9926db0f0144ade5c38",
+    "faces": 100004,
+    "texture_width": 2048
+  }
+}

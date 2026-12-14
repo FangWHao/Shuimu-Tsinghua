@@ -1,0 +1,117 @@
+{
+ "h": 8.49,
+ "day": 277,
+ "profile": "fern",
+ "start": 71,
+ "iris": 6.4,
+ "ease": 0.916,
+ "inertia": 0.281,
+ "spp": 28,
+ "minimum": 6,
+ "noise": 0.052,
+ "tile": 0,
+ "ev": 0.158,
+ "shutter": 0.319,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 272,
+ "phase": 2.731,
+ "bounce": 7,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 16,
+ "filter": 1.28,
+ "key": "K03",
+ "title": "科学馆 · 东墙晨光",
+ "blend": "stage/ReedHerQuad.blend",
+ "anchor": "Science",
+ "count": 120,
+ "path": [
+  [
+   -9.65,
+   -4.746,
+   -0.93
+  ],
+  [
+   -8.93,
+   -4.52,
+   -0.77
+  ],
+  [
+   -2.7,
+   1.62,
+   3.68
+  ],
+  [
+   3.61,
+   4.57,
+   6.14
+  ]
+ ],
+ "pan": [
+  [
+   -4.82,
+   -11,
+   0
+  ],
+  [
+   -3,
+   -1.1,
+   0
+  ],
+  [
+   -1.72,
+   2.04,
+   0
+  ],
+  [
+   1.1,
+   0.42,
+   0
+  ],
+  [
+   2.4,
+   0,
+   0
+  ]
+ ],
+ "mm": [
+  33.82,
+  36.4
+ ],
+ "shift": 0.0,
+ "screen": {
+  "guard": 4.2,
+  "reach": 174,
+  "maxwind": 0.615
+ },
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "origin": [
+  -298.77,
+  48.17,
+  5.166
+ ],
+ "aim": [
+  -355.5,
+  62.79,
+  8.7
+ ],
+ "effects": [
+  "gold"
+ ],
+ "rack": [
+  0.038,
+  0.373,
+  1.58,
+  53.9
+ ],
+ "breath": 0.021,
+ "interlude": [
+  "film_grasslight",
+  "film_grass_heritage"
+ ],
+ "rgb16": true
+}

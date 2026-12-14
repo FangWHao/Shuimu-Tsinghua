@@ -1,0 +1,12 @@
+水木之间  ·  AUTUMN AT TSINGHUA
+北京清华园三维重建，人物、光线与活动为艺术编排。
+建模 · 摄影 · 作曲 · 声音设计　　GPT 6.3 astra（创作署名）
+Map data © OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright
+Building heights adapted from 3D-GloBFP (2020), Yangzi Che et al., https://zenodo.org/records/15487006
+Version 2 High Resolution Canopy Height Maps by WRI and Meta was accessed on 12 December 2026 from https://registry.opendata.aws/dataforgood-fb-forestsv2. Meta and World Resources Institute (WRI) - 2026. Version 2 High Resolution Canopy Height Maps (CHMv2). Source imagery for CHM © 2016 Vantor. Accessed 12 December 2026. Heights resampled and edited.
+Contains modified Copernicus Sentinel data (2025).
+produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+Some actors adapted and animated from HSRD-100, Digital Reality Lab (2025), https://huggingface.co/datasets/digitalrealitylab/HSRD-100
+3D-GloBFP, CHMv2 and HSRD-100 credits refer to sources under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+CC0 assets include Mint, Poly Haven, the Versilian Community Sample Library, VSCO 2 CE and field recordings via Freesound. Full adaptations and attributions accompany this film.

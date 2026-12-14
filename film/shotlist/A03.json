@@ -1,0 +1,95 @@
+{
+ "h": 7.563,
+ "day": 267,
+ "profile": "ginkgo",
+ "start": 312,
+ "iris": 6.318,
+ "ease": 0.271,
+ "inertia": 0.441,
+ "spp": 36,
+ "minimum": 8,
+ "noise": 0.0468,
+ "tile": 0,
+ "ev": 0.208,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 235,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 16,
+ "filter": 1.265,
+ "key": "A03",
+ "title": "光沿铜缝",
+ "blend": "stage/ReedTiles.blend",
+ "anchor": "Scales",
+ "count": 120,
+ "path": [
+  [
+   -4.37,
+   -0.861,
+   -0.456
+  ],
+  [
+   -2.862,
+   -0.611,
+   0.109
+  ],
+  [
+   -0.28,
+   0.148,
+   0.82
+  ],
+  [
+   2.461,
+   0.736,
+   1.716
+  ]
+ ],
+ "pan": [
+  [
+   -0.274,
+   -0.221,
+   0
+  ],
+  [
+   1.181,
+   -0.629,
+   0
+  ],
+  [
+   3.126,
+   -1.285,
+   0
+  ]
+ ],
+ "mm": [
+  86.44,
+  77.472
+ ],
+ "origin": [
+  -338.199,
+  141.062,
+  26.814
+ ],
+ "aim": [
+  -325.543,
+  154.151,
+  21.481
+ ],
+ "screen": {
+  "guard": 3.21,
+  "maxwind": 0.615
+ },
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "interlude": [
+  "film_copper8",
+  "film_quad8",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

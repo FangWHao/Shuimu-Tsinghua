@@ -1,0 +1,103 @@
+{
+ "h": 15.74,
+ "day": 268,
+ "profile": "ginkgo",
+ "start": 217,
+ "iris": 3.5,
+ "ease": 0.115,
+ "inertia": 0.29,
+ "spp": 50,
+ "minimum": 11,
+ "noise": 0.0405,
+ "tile": 0,
+ "ev": -0.06,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 1985,
+ "bounce": 6,
+ "diffuse": 3,
+ "gloss": 3,
+ "transparent": 14,
+ "filter": 1.265,
+ "key": "J06",
+ "title": "蒙民伟人文楼 · 七道深窗",
+ "blend": "stage/ReedEduHumanities.blend",
+ "anchor": "ClassHumanities",
+ "count": 120,
+ "path": [
+  [
+   -3.02,
+   -1.54,
+   -0.25
+  ],
+  [
+   -1.4,
+   -0.55,
+   0.39
+  ],
+  [
+   0.81,
+   0.74,
+   0.74
+  ],
+  [
+   3.24,
+   2.19,
+   0.63
+  ]
+ ],
+ "pan": [
+  [
+   -0.69,
+   -0.64,
+   0
+  ],
+  [
+   -0.27,
+   -0.17,
+   0
+  ],
+  [
+   0.34,
+   0.25,
+   0
+  ],
+  [
+   0.83,
+   0.58,
+   0
+  ]
+ ],
+ "mm": [
+  49.7,
+  51.8
+ ],
+ "screen": {
+  "guard": 3.162,
+  "reach": 174,
+  "maxwind": 0.615
+ },
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "origin": [
+  -21.73,
+  118.4,
+  10.28
+ ],
+ "aim": [
+  -1.69,
+  131.8,
+  13.62
+ ],
+ "shift": 0.0,
+ "phase": 5.562,
+ "interlude": [
+  "film_humanities_finish",
+  "film_teaching_east146",
+  "film_distance8"
+ ],
+ "rgb16": true
+}

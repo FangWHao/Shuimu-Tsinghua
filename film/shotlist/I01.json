@@ -1,0 +1,101 @@
+{
+ "h": 7.711,
+ "day": 234,
+ "profile": "katydid",
+ "start": 157,
+ "iris": 5,
+ "ease": 0.122,
+ "inertia": 0.17,
+ "spp": 41,
+ "minimum": 9,
+ "noise": 0.041,
+ "tile": 0,
+ "ev": -0.028,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 170,
+ "bounce": 8,
+ "diffuse": 4,
+ "gloss": 4,
+ "transparent": 14,
+ "filter": 1.265,
+ "key": "I01",
+ "count": 48,
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "blend": "stage/ReedInHall.blend",
+ "title": "大礼堂 · 拱窗下",
+ "anchor": "Stage",
+ "origin": [
+  -318.90464,
+  166.680885,
+  2.855
+ ],
+ "aim": [
+  -318.045155,
+  150.443617,
+  5.731
+ ],
+ "path": [
+  [
+   0.0,
+   0.352486,
+   -0.649087
+  ],
+  [
+   0.0,
+   0.823652,
+   -1.362833
+  ],
+  [
+   0.0,
+   1.533073,
+   -2.054555
+  ],
+  [
+   0.0,
+   2.181533,
+   -2.677702
+  ]
+ ],
+ "pan": [
+  [
+   0.0,
+   1.127378,
+   0.0
+  ],
+  [
+   0.0,
+   1.028685,
+   0.0
+  ],
+  [
+   0.0,
+   0.941285,
+   0.0
+  ],
+  [
+   0.0,
+   0.848485,
+   0.0
+  ]
+ ],
+ "mm": [
+  19.312347,
+  18.256792
+ ],
+ "focus": [
+  12.051193,
+  13.716648
+ ],
+ "interlude": [
+  "film_chamber8",
+  "film_hall_arch8",
+  "film_distance8"
+ ],
+ "threads": 2,
+ "rgb16": true
+}

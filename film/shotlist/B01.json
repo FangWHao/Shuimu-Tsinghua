@@ -1,0 +1,81 @@
+{
+ "key": "B01",
+ "title": "清华园三字",
+ "blend": "stage/ReedSign.blend",
+ "anchor": "StoneName",
+ "h": 15.497,
+ "day": 282,
+ "profile": "cirrus",
+ "start": 53,
+ "count": 108,
+ "path": [
+  [
+   -1.91,
+   -0.17,
+   -0.86
+  ],
+  [
+   -1.22,
+   -0.051,
+   -0.36
+  ],
+  [
+   0.46,
+   0.23,
+   0.11
+  ],
+  [
+   1.48,
+   0.405,
+   0.16
+  ]
+ ],
+ "pan": [
+  [
+   -0.32,
+   0.69,
+   0
+  ],
+  [
+   0.017,
+   0.266,
+   0
+  ],
+  [
+   0.59,
+   -0.22,
+   0
+  ]
+ ],
+ "mm": [
+  82.1,
+  78.46
+ ],
+ "iris": 5,
+ "ease": 0.24,
+ "inertia": 0.86,
+ "spp": 32,
+ "minimum": 7,
+ "noise": 0.0493,
+ "tile": 0,
+ "ev": 0.109,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "screen": {
+  "guard": 4.03,
+  "maxwind": 0.6
+ },
+ "bounce": 6,
+ "transparent": 14,
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "threads": 12,
+ "seed": 275,
+ "rgb16": true,
+ "diffuse": 3,
+ "gloss": 3,
+ "filter": 1.265
+}

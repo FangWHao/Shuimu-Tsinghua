@@ -1,0 +1,96 @@
+{
+ "h": 15.23,
+ "day": 276,
+ "profile": "katydid",
+ "start": 137,
+ "iris": 6.3,
+ "ease": 0.175,
+ "inertia": 0.174,
+ "spp": 38,
+ "minimum": 8,
+ "noise": 0.0424,
+ "tile": 0,
+ "ev": 0.131,
+ "shutter": 0.5,
+ "gpudn": false,
+ "compositor": "CPU",
+ "animated_seed": false,
+ "seed": 1171,
+ "bounce": 8,
+ "diffuse": 4,
+ "gloss": 4,
+ "transparent": 14,
+ "filter": 1.265,
+ "key": "I05",
+ "count": 48,
+ "lab": true,
+ "lab_threads": 17,
+ "pipeline": 2,
+ "blend": "stage/athleticsfinal.blend",
+ "title": "陈明游泳馆 · 跳台与泳道",
+ "anchor": "Dive",
+ "origin": [
+  255.9699265670013,
+  579.5894525291991,
+  7.595
+ ],
+ "aim": [
+  289.521332398051,
+  600.7562802263342,
+  5.982
+ ],
+ "path": [
+  [
+   -0.78,
+   -0.23,
+   -0.23
+  ],
+  [
+   -0.239,
+   0.003,
+   -0.04
+  ],
+  [
+   0.41,
+   0.108,
+   0.123
+  ],
+  [
+   0.951,
+   0.215,
+   0.252
+  ]
+ ],
+ "pan": [
+  [
+   -0.72,
+   0.01,
+   0
+  ],
+  [
+   0.234,
+   0.326,
+   0
+  ],
+  [
+   0.865,
+   0.631,
+   0
+  ]
+ ],
+ "mm": [
+  27.13,
+  27.66
+ ],
+ "focus": [
+  36.793,
+  36.614
+ ],
+ "interlude": [
+  "film_natatorium9",
+  "film_distance8"
+ ],
+ "phase": 0.954,
+ "threads": 2,
+ "rgb16": true
+}
