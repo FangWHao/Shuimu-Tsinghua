@@ -1,6 +1,7 @@
 .sources/
 build/
-*.blend*
+*.blend
+*.blend[0-9]*
 *.wav
 *.mp4
 *.mkv
