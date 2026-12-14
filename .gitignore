@@ -1,0 +1,14 @@
+.sources/
+build/
+*.blend*
+*.wav
+*.mp4
+*.mkv
+*.exr
+__pycache__/
+.venv/
+*.pyc
+film/checks/
+film/exports/
+logs/
+
