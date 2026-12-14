@@ -4,7 +4,7 @@
 
 这是一部从西山晨光走到主楼日暮的清华园三维短片。校园按米制坐标重建。建筑细部、室内陈设和人物活动包含艺术推演。作品为独立创作，不能用于测绘或导航。
 
-[逐镜剪辑表](film/paperedit.csv)　·　[制作与素材署名](CREDITS.md)　·　[场景及声音源包](https://github.com/FangWHao/Shuimu-Tsinghua/releases/tag/sources-v1)
+[创作提示词](PROMPTS.md)　·　[逐镜剪辑表](film/paperedit.csv)　·　[制作与素材署名](CREDITS.md)　·　[场景及声音源包](https://github.com/FangWHao/Shuimu-Tsinghua/releases/tag/sources-v1)
 
 ## 从这里开始
 
