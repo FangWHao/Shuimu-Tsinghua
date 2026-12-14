@@ -6,24 +6,33 @@
 
 [创作提示词](PROMPTS.md)　·　[逐镜剪辑表](film/paperedit.csv)　·　[制作与素材署名](CREDITS.md)　·　[场景及声音源包](https://github.com/FangWHao/Shuimu-Tsinghua/releases/tag/sources-v1)
 
-## 从这里开始
+## 快速打开完整的三维校园
 
-Git 管理镜头脚本、布光、材质、字幕、调色和剪辑参数。大型 Blender 场景及声音分轨在同一仓库的 Releases 中。只下载 GitHub 的 Source code ZIP 不会取得这些源包。下列脚本会按需下载、校验并还原文件，无需 Git LFS。
+**只想浏览或编辑校园模型？** 在仓库根目录运行 `python fetch.py --master`，完成后用 Blender 5.3.1 打开根目录的 `Tsinghua.blend`。这条命令只还原校园总场景，无需渲染视频。
 
-制作环境为 Windows 11 x64、Blender 5.3.1、Python 3.11 和 NVIDIA OptiX。使用 Windows 自带的宋体、楷体和 Times New Roman 字体，部分中文字体需启用简体中文补充字体。FFmpeg 由 imageio-ffmpeg 提供，制作时使用 9.0.2。建议使用本地 SSD 并预留 70 GiB。
-
-在 PowerShell 中运行
+首次使用可在 Windows PowerShell 中运行以下命令。请先安装 Git 和 Python 3.11。
 
 ```powershell
 git clone https://github.com/FangWHao/Shuimu-Tsinghua.git
 Set-Location Shuimu-Tsinghua
 py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install numpy==2.4.6 zstandard==0.26.0
+.\.venv\Scripts\python.exe fetch.py --master
+```
+
+脚本会从本仓库的 Releases 自动下载约 4.15 GiB 的分包，校验并还原约 7.07 GiB 的总场景。建议预留 25 GiB 磁盘空间，无需 Git LFS。若 Blender 提示剪辑器缺少 MP4 或 WAV，那是影片输出的占位链接，不影响浏览三维模型。
+
+## 可选 · 准备影片制作工程
+
+制作环境为 Windows 11 x64、Blender 5.3.1、Python 3.11 和 NVIDIA OptiX。使用 Windows 自带的宋体、楷体和 Times New Roman 字体，部分中文字体需启用简体中文补充字体。FFmpeg 由 imageio-ffmpeg 提供，制作时使用 9.0.2。建议使用本地 SSD 并预留 70 GiB。
+
+在上面创建的虚拟环境中补齐依赖，运行以下命令可还原并校验全部源文件，包括 36 个分镜场景及声音分轨。逐镜脚本会重建镜头中的新增对象、材质和动态效果。
+
+```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe fetch.py
 .\.venv\Scripts\python.exe fetch.py --verify
 ```
-
-打开 `Tsinghua.blend` 即可浏览合并的校园场景。主工程剪辑器的 MP4 和 WAV 链接指向本地渲染输出，首次出片前这些链接为空。完整再渲染使用 36 个保留了逐镜调整的源场景，由脚本重建镜头中的新增对象、材质和动态效果。
 
 只想看一个镜头时，可以跳过上面的两条 fetch 命令。以下命令会自动补齐机械工程馆所需的场景，按原采样渲染中间一帧，写到 `build/samples/native/M01.mp4`，并保留未调色的 PNG。
 
