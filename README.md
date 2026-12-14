@@ -33,21 +33,15 @@ py -3.11 -m venv .venv
 
 ## 重渲全片
 
-**原片后期**　先自行准备 [Visual Enhancer 28](https://github.com/Merserk/dlss5-visual-enhancer/releases)，将下面的路径换成本机便携版 CLI 地址。该第三方程序及其运行库不随工程分发，也不会自动下载或启动。仅在信任来源、核验程序并确认显卡支持后选用此模式。制作机的 VE_CLI.exe SHA-256 为 `5ff9788c7a2e85bd65dd5bcd30c6604f3192850e3dabeff40486ebcea9036e5d`。
-
-```powershell
-.\.venv\Scripts\python.exe film.py --ve "C:\Tools\VE28\VE_CLI.exe"
-```
-
-原片首镜以 3840 × 2160 拍摄并用 Spline36 缩至 1080p，其余为原生 1080p。每镜以 16 位 RGB 无损传递，进行等尺寸神经渲染 B、强度 0.32，再按镜头应用 3D LUT、印入字卡并编码 AVC。没有使用插帧。显卡、驱动和软件版本会影响像素结果。
-
-**纯 Cycles 版**　运行下面的命令可跳过神经处理，保留完整时长、运镜、调色、字幕与混音。两版的表面细节会有差异。
+以下命令用 Blender Cycles 逐帧渲染全部 45 个镜头，并完成调色、字幕、剪辑和混音。
 
 ```powershell
 .\.venv\Scripts\python.exe film.py --native
 ```
 
-两种方式都写到 `film/exports/Shuimu_149_1080p.mp4` 和 `film/exports/Shuimu_149_PCM24.wav`。保留多个版本时请先另存。所有成片、测试图、临时帧和软件运行库都排除在版本管理之外。
+开场镜头以 3840 × 2160 渲染并缩至 1080p，其余镜头以 1920 × 1080 渲染。若想自行制作后期，可在命令末尾加上 `--keep-frames`，保留 `build/frames/release/` 下各镜头调色前的 PNG 序列。不同的后期流程会影响最终画面。
+
+视频和音频分别输出到 `film/exports/Shuimu_149_1080p.mp4` 和 `film/exports/Shuimu_149_PCM24.wav`。保留多个版本时请先另存。所有成片、测试图、临时帧和软件运行库都排除在版本管理之外。
 
 | 用法 | 作用 |
 | --- | --- |

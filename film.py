@@ -132,13 +132,13 @@ def main():
     parser.add_argument('--keep-frames', action='store_true')
     parser.add_argument('--resume', action='store_true', help='Reuse completed shots and frames after interruption')
     post = parser.add_mutually_exclusive_group()
-    post.add_argument('--native', action='store_true', help='Skip the optional external neural pass')
-    post.add_argument('--ve', type=Path, help='Path to Visual Enhancer 28 VE_CLI.exe')
+    post.add_argument('--native', action='store_true', help='Use the built-in Cycles and FFmpeg workflow')
+    post.add_argument('--ve', type=Path, help='Path to the optional legacy post-processing CLI')
     args = parser.parse_args()
     if args.audio:
         return mix()
     if not args.ve and not args.native:
-        parser.error('Choose --ve PATH for the release look or --native for the Cycles-only version')
+        parser.error('Use --native for the built-in workflow or specify a compatible post-processing CLI')
     if args.ve:
         args.ve = args.ve.resolve(strict=True)
     folder = BUILD / ('samples' if args.sample else 'cut') / ('nrb32' if args.ve else 'native')
